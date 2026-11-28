@@ -11,33 +11,33 @@
 }
 
 :root {
-  --bg-canvas: #0d1117;
-  --bg-surface: #161b22;
-  --bg-subtle: #21262d;
-  --bg-header: rgba(13, 17, 23, 0.92);
-  --border-default: #30363d;
-  --border-muted: #21262d;
-  --border-accent: #58a6ff;
+  --bg-canvas: #050a06;
+  --bg-surface: #09130b;
+  --bg-subtle: #0e1e12;
+  --bg-header: rgba(5, 10, 6, 0.94);
+  --border-default: #194022;
+  --border-muted: #112b17;
+  --border-accent: #33ff66;
 
-  --text-primary: #f0f6fc;
-  --text-body: #c9d1d9;
-  --text-muted: #8b949e;
+  --text-primary: #7dff9b;
+  --text-body: #5cd678;
+  --text-muted: #39964e;
 
-  --accent-primary: #58a6ff;
-  --accent-hover: #79c0ff;
-  --accent-green: #2ea043;
-  --accent-green-hover: #3fb950;
-  --accent-orange: #d29922;
+  --accent-primary: #33ff66;
+  --accent-hover: #7dff9b;
+  --accent-green: #33ff66;
+  --accent-green-hover: #7dff9b;
+  --accent-orange: #ffb000;
 
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sans: "Lucida Console", "Courier New", Consolas, monospace;
+  --font-mono: "Lucida Console", "Courier New", Consolas, monospace;
 
-  --radius-sm: 4px;
-  --radius-md: 6px;
-  --radius-lg: 10px;
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
 
-  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.35);
-  --shadow-hover: 0 10px 30px rgba(0, 0, 0, 0.55);
+  --shadow-card: 0 0 0 transparent;
+  --shadow-hover: 0 0 18px rgba(51, 255, 102, 0.16);
 }
 
 html {
@@ -60,14 +60,12 @@ body {
   top: 0;
   z-index: 1000;
   background: var(--bg-header);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-default);
   transform: translateZ(0);
 }
 
 .nav-container {
-  max-width: 1400px;
+  max-width: 100%;
   margin: 0 auto;
   padding: 0.75rem 1.5rem;
   display: flex;
@@ -126,7 +124,7 @@ body {
 
 .nav-links a.active {
   color: var(--accent-primary);
-  background: rgba(88, 166, 255, 0.1);
+  background: rgba(51, 255, 102, 0.1);
   font-weight: 600;
 }
 
@@ -163,11 +161,11 @@ body {
 .portfolio-hero {
   padding: 3.5rem 1.5rem 2rem;
   border-bottom: 1px solid var(--border-muted);
-  background: linear-gradient(180deg, rgba(22, 27, 34, 0.6) 0%, rgba(13, 17, 23, 0) 100%);
+  background: linear-gradient(180deg, rgba(22, 27, 34, 0.6) 0%, rgba(5, 10, 6, 0) 100%);
 }
 
 .hero-container {
-  max-width: 1400px;
+  max-width: 100%;
   margin: 0 auto;
 }
 
@@ -228,7 +226,7 @@ body {
 }
 
 .controls-container {
-  max-width: 1400px;
+  max-width: 100%;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
@@ -266,7 +264,7 @@ body {
 
 .filter-pill.active {
   background: var(--accent-primary);
-  color: #0d1117;
+  color: #050a06;
   font-weight: 600;
   border-color: var(--accent-primary);
 }
@@ -282,7 +280,7 @@ body {
 
 .filter-pill.active .count-badge {
   background: rgba(0, 0, 0, 0.2);
-  color: #0d1117;
+  color: #050a06;
 }
 
 .search-toolbar {
@@ -324,7 +322,7 @@ body {
 
 .search-box input:focus {
   border-color: var(--accent-primary);
-  box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.15);
+  box-shadow: 0 0 0 3px rgba(51, 255, 102, 0.15);
 }
 
 .search-box input::placeholder {
@@ -362,7 +360,7 @@ body {
 
 /* --- Projects Main Grid --- */
 .projects-main {
-  max-width: 1400px;
+  max-width: 100%;
   margin: 0 auto;
   padding: 2rem 1.5rem 5rem;
 }
@@ -393,7 +391,7 @@ body {
 
 .project-card:hover {
   transform: translateY(-3px);
-  border-color: rgba(88, 166, 255, 0.45);
+  border-color: rgba(51, 255, 102, 0.45);
   box-shadow: var(--shadow-hover);
 }
 
@@ -445,7 +443,7 @@ body {
   font-size: 0.8rem;
   font-weight: 600;
   color: #ffffff;
-  background: rgba(13, 17, 23, 0.85);
+  background: rgba(5, 10, 6, 0.85);
   border: 1px solid rgba(255, 255, 255, 0.2);
   padding: 0.35rem 0.75rem;
   border-radius: 20px;
@@ -458,8 +456,7 @@ body {
   position: absolute;
   bottom: 0.65rem;
   right: 0.65rem;
-  background: rgba(13, 17, 23, 0.85);
-  backdrop-filter: blur(4px);
+  background: rgba(5, 10, 6, 0.85);
   color: var(--text-primary);
   font-family: var(--font-mono);
   font-size: 0.7rem;
@@ -486,7 +483,7 @@ body {
   height: 34px;
   border: 1px solid var(--border-default);
   border-radius: var(--radius-sm);
-  background: #0d1117;
+  background: #050a06;
   padding: 0;
   cursor: pointer;
   overflow: hidden;
@@ -558,9 +555,9 @@ body {
 }
 
 .badge-commercial {
-  background: rgba(88, 166, 255, 0.12);
+  background: rgba(51, 255, 102, 0.12);
   color: var(--accent-primary);
-  border: 1px solid rgba(88, 166, 255, 0.3);
+  border: 1px solid rgba(51, 255, 102, 0.3);
 }
 
 .badge-client {
@@ -759,7 +756,7 @@ body {
 
 .btn-reset-filter {
   background: var(--accent-primary);
-  color: #0d1117;
+  color: #050a06;
   font-weight: 600;
   font-size: 0.85rem;
   padding: 0.5rem 1rem;
@@ -791,7 +788,6 @@ body {
   position: absolute;
   inset: 0;
   background: rgba(0, 0, 0, 0.9);
-  backdrop-filter: blur(8px);
 }
 
 .lightbox-container {
@@ -845,7 +841,7 @@ body {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  background: rgba(13, 17, 23, 0.8);
+  background: rgba(5, 10, 6, 0.8);
   border: 1px solid rgba(255, 255, 255, 0.2);
   color: #ffffff;
   font-size: 1.5rem;
@@ -860,8 +856,8 @@ body {
 }
 
 .lightbox-nav:hover {
-  background: rgba(88, 166, 255, 0.8);
-  color: #0d1117;
+  background: rgba(51, 255, 102, 0.8);
+  color: #050a06;
   transform: translateY(-50%) scale(1.05);
 }
 
@@ -924,4 +920,97 @@ body {
   .search-box {
     max-width: 100%;
   }
+}
+
+
+/* ==========================================================================
+   Fallout / RobCo Terminal Sync Layer
+   ========================================================================== */
+html, body {
+  font-family: "Lucida Console", "Courier New", Consolas, monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  background-color: #050a06;
+  color: #33ff66;
+}
+
+.global-header,
+.controls-section,
+.portfolio-hero {
+  background: #09130b;
+  border-bottom: 1px solid #194022;
+}
+
+.portfolio-hero {
+  padding: 1.25rem;
+  background: #050a06;
+  border-bottom: 1px dashed #194022;
+}
+
+.hero-title {
+  font-size: 1.35rem;
+  color: #ffb000;
+  margin-bottom: 0.4rem;
+}
+
+.hero-subtitle {
+  font-size: 0.9rem;
+  color: #26b84c;
+  margin-bottom: 0.75rem;
+}
+
+.hero-metrics {
+  display: none;
+}
+
+.nav-container,
+.hero-container,
+.controls-container,
+.projects-main {
+  max-width: 100%;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.filter-pill,
+.action-btn,
+.card-btn,
+.project-card,
+.tech-chip,
+.search-box input {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.filter-pill {
+  background: transparent;
+  border: 1px solid #194022;
+  color: #26b84c;
+  padding: 0.3rem 0.6rem;
+}
+
+.filter-pill:hover,
+.filter-pill.active,
+.action-btn:hover,
+.card-btn:hover,
+.nav-links a:hover {
+  background: #33ff66 !important;
+  color: #050a06 !important;
+  border-color: #33ff66 !important;
+  transform: none !important;
+}
+
+.project-card {
+  background: #050a06;
+  border: 1px solid #194022;
+}
+
+.project-card:hover {
+  background: #09130b;
+  border-color: #33ff66;
+  transform: none !important;
+}
+
+.badge-category {
+  color: #ffb000;
 }

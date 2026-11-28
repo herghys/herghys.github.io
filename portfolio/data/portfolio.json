@@ -1,12 +1,56 @@
 [
     {
+        "title": "VR Simulasi Bencana",
+        "icon": "",
+        "description": "Confidential multiplayer VR disaster simulation game developed at PT. Falah Inovasi Teknologi. Served as system integrator unifying VR interaction mechanics, multiplayer networking, and simulation modules into a cohesive training experience.",
+        "projectTime": {
+            "startDate": "March 2025",
+            "endDate": "December 2025",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Served as system integrator combining VR gameplay, simulation mechanics, and multiplayer networking modules",
+            "Integrated interactive disaster simulation scenarios for multi-user VR environments",
+            "Coordinated cross-system compatibility, stability, and performance optimization in Unity3D"
+        ],
+        "technologies": [
+            "Unity3D",
+            "C#",
+            "VR",
+            "Multiplayer Networking",
+            "Simulation",
+            "Git"
+        ],
+        "repo": {
+            "link": "",
+            "isPrivate": true
+        },
+        "store": {
+            "link": "",
+            "isAvailable": false
+        },
+        "screenshot": {
+            "orientation": "landscape",
+            "path": "",
+            "images": []
+        },
+        "isGame": true,
+        "isMultiplayerGame": true,
+        "isApplication": false,
+        "isPersonalProject": false,
+        "isWorkProject": true,
+        "isClientProject": false,
+        "isFreelanceProject": false,
+        "isOpenSource": false
+    },
+    {
         "title": "Linjun Nail Art",
         "icon": "",
         "description": "E-commerce showcase website and digital lookbook for Linjun Nail Art & Eyelashes, a handmade press-on nail studio. Features curated product catalogs, design collections, responsive galleries, and WhatsApp direct ordering workflows.",
         "projectTime": {
-            "startDate": "2024",
-            "endDate": "Now",
-            "currentlyWorking": true
+            "startDate": "June 2026",
+            "endDate": "August 2026",
+            "currentlyWorking": false
         },
         "tasks": [
             "Designed and developed responsive product catalog and digital showcase for handmade press-on nails",
@@ -80,6 +124,7 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": true,
         "isWorkProject": false,
@@ -125,6 +170,49 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
+        "isApplication": false,
+        "isPersonalProject": true,
+        "isWorkProject": false,
+        "isClientProject": false,
+        "isFreelanceProject": false,
+        "isOpenSource": false
+    },
+    {
+        "title": "Tap But Colored",
+        "icon": "",
+        "description": "Color-based reflex and tapping arcade mobile game published under Herghys Studio on Google Play.",
+        "projectTime": {
+            "startDate": "2026",
+            "endDate": "2026",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Designed and programmed color-matching reflex tap mechanics and scoring progression",
+            "Built responsive portrait UI and smooth touch feedback for Android devices",
+            "Packaged and published the game on Google Play Store under Herghys Studio"
+        ],
+        "technologies": [
+            "Unity3D",
+            "C#",
+            "Android",
+            "Git"
+        ],
+        "repo": {
+            "link": "",
+            "isPrivate": true
+        },
+        "store": {
+            "link": "https://play.google.com/store/apps/details?id=com.HerghysStudio.TapColored",
+            "isAvailable": true
+        },
+        "screenshot": {
+            "orientation": "portrait",
+            "path": "",
+            "images": []
+        },
+        "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": true,
         "isWorkProject": false,
@@ -193,6 +281,7 @@
         "technologies": [
             "C#",
             "Unity3D",
+            "Multiplayer",
             "Visual Studio",
             "Firebase SDK",
             "Git",
@@ -233,6 +322,7 @@
             ]
         },
         "isGame": true,
+        "isMultiplayerGame": true,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": true,
@@ -294,6 +384,7 @@
             ]
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": true,
@@ -349,6 +440,7 @@
             ]
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": true,
@@ -393,6 +485,7 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": true,
         "isPersonalProject": false,
         "isWorkProject": true,
@@ -437,6 +530,7 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": true,
         "isPersonalProject": false,
         "isWorkProject": true,
@@ -482,6 +576,7 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": true,
@@ -526,6 +621,7 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": true,
@@ -570,6 +666,7 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": true,
@@ -613,6 +710,7 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": true,
@@ -657,6 +755,7 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": true,
@@ -700,6 +799,7 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": true,
@@ -743,6 +843,7 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": true,
@@ -799,6 +900,7 @@
             ]
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": false,
@@ -852,6 +954,7 @@
             ]
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": false,
@@ -894,6 +997,7 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": false,
@@ -949,6 +1053,7 @@
             ]
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": false,
         "isWorkProject": false,
@@ -990,6 +1095,7 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": true,
         "isPersonalProject": false,
         "isWorkProject": false,
@@ -1070,6 +1176,7 @@
             "images": []
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": true,
         "isPersonalProject": false,
         "isWorkProject": false,
@@ -1080,7 +1187,7 @@
     {
         "title": "Logibot",
         "icon": "",
-        "description": "Undergraduate thesis project \u2014 an educational 3D robotics logic and puzzle game built in Unity featuring custom Shader Graph visual effects, Cinemachine camera rigging, and the new Unity Input System.",
+        "description": "Undergraduate thesis project — an educational 3D robotics logic and puzzle game built in Unity featuring custom Shader Graph visual effects, Cinemachine camera rigging, and the new Unity Input System.",
         "projectTime": {
             "startDate": "July 2021",
             "endDate": "September 2021",
@@ -1131,6 +1238,7 @@
             ]
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": false,
         "isPersonalProject": true,
         "isWorkProject": false,
@@ -1177,6 +1285,7 @@
             ]
         },
         "isGame": true,
+        "isMultiplayerGame": false,
         "isApplication": true,
         "isPersonalProject": true,
         "isWorkProject": false,
@@ -1429,7 +1538,7 @@
     {
         "title": "Temperature Monitoring Module",
         "icon": "",
-        "description": "Client hardware engineering project with Run System (PT. Global Sukses Solusi) \u2014 real-world industrial hardware device for high-temperature monitoring built using Arduino microcontrollers, connected to a C# (Windows Forms) desktop telemetry application and MySQL database.",
+        "description": "Client hardware engineering project with Run System (PT. Global Sukses Solusi) — real-world industrial hardware device for high-temperature monitoring built using Arduino microcontrollers, connected to a C# (Windows Forms) desktop telemetry application and MySQL database.",
         "projectTime": {
             "startDate": "July 2018",
             "endDate": "August 2018",

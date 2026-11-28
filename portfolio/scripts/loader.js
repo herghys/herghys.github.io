@@ -64,6 +64,16 @@
             categories.push('ar-vr-sim');
         }
 
+        // Multiplayer
+        if (project.IsMultiplayerGame || project.isMultiplayerGame || /\bmultiplayer\b/i.test(fullText)) {
+            categories.push('multiplayer');
+        }
+
+        // Multiplayer
+        if (project.isMultiplayerGame || /\bmultiplayer\b/i.test(fullText)) {
+            categories.push('multiplayer');
+        }
+
         // Tools & Utilities
         if ((project.isApplication && !project.isGame) || /\b(tool|wpf|winforms|extension|helper|comparer|monitoring|module|linq|utility)\b/i.test(fullText)) {
             if (!categories.includes('tools')) {
@@ -383,6 +393,7 @@
             'client': 0,
             'games': 0,
             'ar-vr-sim': 0,
+            'multiplayer': 0,
             'tools': 0,
             'personal': 0,
             'opensource': 0

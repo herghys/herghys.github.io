@@ -5,27 +5,27 @@
    ========================================================================== */
 
 :root {
-  --bg: #0b0d13;
-  --surface: #141724;
-  --surface-hover: #191e30;
-  --border: rgba(255, 255, 255, 0.08);
-  --border-hover: rgba(59, 130, 246, 0.45);
-  
-  --text-primary: #f8fafc;
-  --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
-  --text-dim: #64748b;
-  
-  --accent: #3b82f6;
-  --accent-hover: #2563eb;
-  --accent-subtle: rgba(59, 130, 246, 0.12);
-  --accent-border: rgba(59, 130, 246, 0.3);
-  
-  --tag-bg: rgba(255, 255, 255, 0.04);
-  --tag-border: rgba(255, 255, 255, 0.09);
-  
-  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --bg: #050a06;
+  --surface: #09130b;
+  --surface-hover: #0e1e12;
+  --border: #194022;
+  --border-hover: #33ff66;
+
+  --text-primary: #ffb000;
+  --text-secondary: #33ff66;
+  --text-muted: #26b84c;
+  --text-dim: #197a32;
+
+  --accent: #33ff66;
+  --accent-hover: #7dff9b;
+  --accent-subtle: rgba(51, 255, 102, 0.12);
+  --accent-border: #194022;
+
+  --tag-bg: #09130b;
+  --tag-border: #194022;
+
+  --font-sans: "Lucida Console", "Courier New", Consolas, monospace;
+  --font-mono: "Lucida Console", "Courier New", Consolas, monospace;
 }
 
 * {
@@ -54,9 +54,7 @@ body {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(11, 13, 19, 0.88);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: #09130b;
   border-bottom: 1px solid var(--border);
 }
 

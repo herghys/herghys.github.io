@@ -4,24 +4,24 @@
    ========================================================================== */
 
 :root {
-    --bg: #0d1117;
-    --surface: #161b22;
-    --surface-hover: #1c2128;
-    --surface-card: rgba(255, 255, 255, 0.02);
-    --border: #30363d;
-    --border-subtle: rgba(255, 255, 255, 0.06);
-    --border-hover: #58a6ff;
-    --text-primary: #f0f6fc;
-    --text-secondary: #c9d1d9;
-    --text-muted: #8b949e;
-    --text-dim: #6e7681;
-    --accent: #58a6ff;
-    --accent-muted: #388bfd;
-    --accent-bg: rgba(56, 139, 253, 0.1);
-    --tag-bg: rgba(110, 118, 129, 0.12);
-    --tag-border: rgba(110, 118, 129, 0.2);
-    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-    --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    --bg: #050a06;
+    --surface: #09130b;
+    --surface-hover: #0e1e12;
+    --surface-card: #09130b;
+    --border: #194022;
+    --border-subtle: #112b17;
+    --border-hover: #33ff66;
+    --text-primary: #7dff9b;
+    --text-secondary: #5cd678;
+    --text-muted: #39964e;
+    --text-dim: #2b753c;
+    --accent: #33ff66;
+    --accent-muted: #ffb000;
+    --accent-bg: rgba(51, 255, 102, 0.1);
+    --tag-bg: #0e1e12;
+    --tag-border: #194022;
+    --font-sans: "Lucida Console", "Courier New", Consolas, monospace;
+    --font-mono: "Lucida Console", "Courier New", Consolas, monospace;
 }
 
 *, *::before, *::after {
@@ -48,9 +48,7 @@ body {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(13, 17, 23, 0.94);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    background: rgba(5, 10, 6, 0.94);
     border-bottom: 1px solid var(--border);
     padding: 0.65rem 1.5rem;
     display: flex;
@@ -320,12 +318,12 @@ body {
 
 .btn-sidebar.btn-primary {
     background: var(--accent-bg);
-    border-color: rgba(88, 166, 255, 0.35);
+    border-color: rgba(51, 255, 102, 0.35);
     color: var(--accent);
 }
 
 .btn-sidebar.btn-primary:hover {
-    background: rgba(88, 166, 255, 0.2);
+    background: rgba(51, 255, 102, 0.2);
     border-color: var(--accent);
     color: #fff;
 }
@@ -817,4 +815,57 @@ details.role-card[open] > summary.role-header .chevron-sm {
     .role-content {
         padding-left: 1.15rem;
     }
+}
+
+
+/* ==========================================================================
+   Fallout / RobCo Terminal Sync Layer
+   ========================================================================== */
+html, body {
+  font-family: "Lucida Console", "Courier New", Consolas, monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  background-color: #050a06;
+  color: #33ff66;
+}
+
+.nav {
+  background: #09130b;
+  border-bottom: 1px solid #194022;
+}
+
+.container {
+  max-width: 100%;
+  padding: 1.25rem;
+}
+
+.sidebar,
+.section-card,
+.exp-card,
+.project-card,
+.skill-tag,
+.social-pill,
+.btn-sidebar,
+.nav-portfolio-btn {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.profile-pic {
+  border-radius: 0 !important;
+  border: 1px solid #197a32;
+  filter: grayscale(100%) sepia(100%) hue-rotate(85deg) saturate(220%) contrast(1.05);
+}
+
+a:hover,
+.social-pill:hover,
+.btn-sidebar:hover,
+.nav-portfolio-btn:hover {
+  background: #33ff66 !important;
+  color: #050a06 !important;
+  border-color: #33ff66 !important;
+}
+
+h1, h2, h3, .section-title, .sidebar-heading {
+  color: #ffb000;
 }
