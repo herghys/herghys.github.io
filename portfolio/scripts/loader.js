@@ -559,12 +559,20 @@
         // Search input with requestAnimationFrame debouncing
         const searchInput = document.getElementById('project-search');
         const clearBtn = document.getElementById('clear-search');
+        let justFocusedViaSlash = false;
 
         if (searchInput) {
             searchInput.addEventListener('input', function () {
+                if (justFocusedViaSlash && searchInput.value === '/') {
+                    searchInput.value = '';
+                }
+                justFocusedViaSlash = false;
                 searchQuery = searchInput.value.trim().toLowerCase();
+                if (searchInput.parentElement) {
+                    searchInput.parentElement.classList.toggle('has-query', Boolean(searchQuery));
+                }
                 if (clearBtn) {
-                    clearBtn.style.display = searchQuery ? 'block' : 'none';
+                    clearBtn.style.display = searchQuery ? 'flex' : 'none';
                 }
                 if (searchRafId) cancelAnimationFrame(searchRafId);
                 searchRafId = requestAnimationFrame(filterProjects);
@@ -576,6 +584,9 @@
                 if (searchInput) {
                     searchInput.value = '';
                     searchInput.focus();
+                    if (searchInput.parentElement) {
+                        searchInput.parentElement.classList.remove('has-query');
+                    }
                 }
                 searchQuery = '';
                 clearBtn.style.display = 'none';
@@ -589,6 +600,9 @@
             resetBtn.addEventListener('click', function () {
                 if (searchInput) {
                     searchInput.value = '';
+                    if (searchInput.parentElement) {
+                        searchInput.parentElement.classList.remove('has-query');
+                    }
                 }
                 searchQuery = '';
                 if (clearBtn) clearBtn.style.display = 'none';
@@ -622,17 +636,31 @@
             });
         }
 
-        // Keyboard navigation
+        // Keyboard navigation (Lightbox + "/" quick search focus)
         document.addEventListener('keydown', function (e) {
             const modalEl = document.getElementById('lightbox-modal');
-            if (!modalEl || !modalEl.classList.contains('is-active')) return;
+            if (modalEl && modalEl.classList.contains('is-active')) {
+                if (e.key === 'Escape') {
+                    closeLightbox();
+                } else if (e.key === 'ArrowLeft') {
+                    prevLightboxImage();
+                } else if (e.key === 'ArrowRight') {
+                    nextLightboxImage();
+                }
+                return;
+            }
 
-            if (e.key === 'Escape') {
-                closeLightbox();
-            } else if (e.key === 'ArrowLeft') {
-                prevLightboxImage();
-            } else if (e.key === 'ArrowRight') {
-                nextLightboxImage();
+            if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey &&
+                searchInput && document.activeElement !== searchInput &&
+                (!document.activeElement || !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName))) {
+                e.preventDefault();
+                justFocusedViaSlash = true;
+                searchInput.focus();
+                setTimeout(function () {
+                    justFocusedViaSlash = false;
+                }, 60);
+            } else if (e.key === 'Escape' && searchInput && document.activeElement === searchInput) {
+                searchInput.blur();
             }
         });
     }

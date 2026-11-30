@@ -1,131 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Helmi Arghya Santosa - Unity Game Developer &amp; Software Engineer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
-    <link rel="stylesheet" href="styles/index.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"></noscript>
-    <script src="scripts/loader.js" defer></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Helmi Arghya Santosa — Unity Game Developer &amp; C#/.NET Engineer</title>
+    <meta name="description" content="34 delivered engineering and game development projects across Unity 2D/3D, VR/AR simulations, multiplayer systems, and C#/.NET developer tools." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles/tokens.css?v=17" />
+    <script>
+        window.HERGHYS_ROOT = '../';
+        window.HERGHYS_INITIAL_VIEW = 'portfolio:all';
+    </script>
+    <script src="../scripts/term-shell.js?v=17" defer></script>
 </head>
-<body>
-    <!-- Global Header -->
-    <header class="global-header">
-        <div class="nav-container">
-            <a href="../" class="nav-brand">
-                <span class="brand-name">Helmi Arghya Santosa</span>
-                <span class="brand-role">Portfolio</span>
-            </a>
-            <nav class="nav-links">
-                <a href="../">Home</a>
-                <a href="../resume/">Resume</a>
-                <a href="./" class="active">Portfolios</a>
-                <a href="https://www.linkedin.com/in/herghys" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a href="https://github.com/herghys" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </nav>
-            <div class="header-actions">
-                <a href="https://drive.google.com/file/d/1Q7UuZsTk4Tj1moM01pC82HSBejHCvc-9/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="action-btn" title="View Portfolio PDF on Google Drive">
-                    <i class="fas fa-file-pdf"></i> <span>Original PDF</span>
-                </a>
-                <a href="https://docs.google.com/document/d/1Z-HN-c7AQY00pzjN1js00HZmzPowtKDe/edit?usp=sharing&ouid=117628878197036348511&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="action-btn" title="Open Portfolio Document in Google Docs">
-                    <i class="fas fa-file-word"></i> <span>Word (.docx)</span>
-                </a>
-                <a href="print.html" class="action-btn" title="Clean print and text document view">
-                    <i class="fas fa-print"></i> <span>Print View</span>
-                </a>
-            </div>
+<body class="ide-desktop">
+
+    <canvas id="desktop-bg-canvas" class="desktop-bg-canvas" aria-hidden="true"></canvas>
+
+    <!-- Permanently Docked Left Two-Column Navigation (Explorer + Content) -->
+    <div class="desktop-dock">
+        <div class="mobile-dock-bar">
+            <button type="button" class="mobile-tree-toggle" id="mobile-tree-toggle" aria-label="Toggle explorer and content navigation">
+                <span>&equiv;</span>
+                <span id="mobile-active-label">portfolio/all</span>
+            </button>
+            <span class="ide-title">herghys@dev</span>
         </div>
-    </header>
 
-    <!-- Hero Showcase Intro -->
-    <section class="portfolio-hero">
-        <div class="hero-container">
-            <h1 class="hero-title">Engineering &amp; Game Development Portfolio</h1>
-            <p class="hero-subtitle">
-                A curated showcase of 32 delivered projects spanning commercial simulations, mobile &amp; WebGL games, AR systems, and open-source developer tooling built with Unity, C#, and .NET across 7+ years of engineering.
-            </p>
-            <div class="hero-metrics">
-                <div class="metric-item">
-                    <span class="metric-num">34</span>
-                    <span class="metric-label">Delivered Projects</span>
+        <div class="dock-rails-wrap has-projects-rail" id="dock-rails-wrap">
+            <aside class="explorer-rail" aria-label="Explorer sections">
+                <div class="dock-brand-bar">
+                    <span><span class="dock-brand-prompt">herghys@dev</span>:~</span>
+                    <span class="term-win-tag">dock</span>
                 </div>
-                <div class="metric-item">
-                    <span class="metric-num">7+</span>
-                    <span class="metric-label">Years Experience</span>
+                <div class="rail-hdr">
+                    <span>Explorer</span>
+                    <span class="rail-hdr-path">~/</span>
                 </div>
-                <div class="metric-item">
-                    <span class="metric-num">23</span>
-                    <span class="metric-label">Commercial &amp; Client Projects</span>
+                <nav class="explorer-nav" aria-label="Primary sections">
+                    <button type="button" class="explorer-item" data-group="about">
+                        <span class="explorer-item-label"><span class="explorer-prefix">&gt;</span><span>About</span></span>
+                        <span class="explorer-badge">4</span>
+                    </button>
+                    <button type="button" class="explorer-item is-active" data-group="portfolio">
+                        <span class="explorer-item-label"><span class="explorer-prefix">&gt;</span><span>Projects</span></span>
+                        <span class="explorer-badge">34</span>
+                    </button>
+                    <a class="explorer-item explorer-external" href="../resume/" target="_blank" rel="noopener noreferrer" title="Opens Resume in a new browser tab">
+                        <span class="explorer-item-label"><span class="explorer-prefix">&gt;</span><span>Resume</span></span>
+                        <span class="explorer-badge">&nearr;</span>
+                    </a>
+                    <a class="explorer-item explorer-external" href="../PrivacyPolicyCollection/" target="_blank" rel="noopener noreferrer" title="Opens Privacy Policy Collection in a new browser tab">
+                        <span class="explorer-item-label"><span class="explorer-prefix">&gt;</span><span>Privacy</span></span>
+                        <span class="explorer-badge">&nearr;</span>
+                    </a>
+                </nav>
+                <div class="sidebar-footer">
+                    <span class="sidebar-quick-title">External</span>
+                    <div class="sidebar-quick-links">
+                        <a href="https://github.com/herghys" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                        <a href="https://www.linkedin.com/in/herghys" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+                        <a href="https://steamcommunity.com/id/herghys" target="_blank" rel="noopener noreferrer">Steam &nearr;</a>
+                    </div>
                 </div>
-                <div class="metric-item">
-                    <span class="metric-num">7</span>
-                    <span class="metric-label">Open Source Tools</span>
+            </aside>
+
+            <aside class="content-rail" aria-label="Content sub-navigation">
+                <div class="rail-hdr">
+                    <span>Content</span>
+                    <span class="rail-hdr-path" id="content-rail-path">~/projects</span>
                 </div>
-            </div>
+                <div class="content-tab-list" id="content-tab-list" role="tablist" aria-orientation="vertical" aria-label="Section windows"></div>
+                <div class="content-rail-footer">
+                    <span id="content-rail-count">8 items</span>
+                    <span>click opens window</span>
+                </div>
+            </aside>
+
+            <!-- Dynamic Level 3: Projects List in Selected Category -->
+            <aside class="projects-rail" id="projects-rail" aria-label="Projects in selected category">
+                <div class="rail-hdr">
+                    <span>Items</span>
+                    <span class="rail-hdr-path" id="projects-rail-cat">All Projects</span>
+                </div>
+                <div class="rail-search-wrap">
+                    <input type="search" id="rail-project-search" class="rail-search-input" placeholder="&gt; filter titles/tech..." aria-label="Filter projects in category" autocomplete="off" spellcheck="false" />
+                    <button type="button" id="rail-grid-btn" class="rail-grid-btn">&gt; open category grid (34)</button>
+                </div>
+                <div class="content-tab-list" id="projects-rail-list" role="listbox" aria-label="Projects list"></div>
+                <div class="content-rail-footer">
+                    <span id="projects-rail-count">34 projects</span>
+                    <span>click opens window</span>
+                </div>
+            </aside>
         </div>
-    </section>
+    </div>
 
-    <!-- Controls: Filter & Live Search -->
-    <section class="controls-section">
-        <div class="controls-container">
-            <!-- Category Tabs -->
-            <div class="category-filters" id="category-filters">
-                <button type="button" class="filter-pill active" data-filter="all">All <span class="count-badge">32</span></button>
-                <button type="button" class="filter-pill" data-filter="commercial">Commercial <span class="count-badge">23</span></button>
-                <button type="button" class="filter-pill" data-filter="client">Client Projects <span class="count-badge">9</span></button>
-                <button type="button" class="filter-pill" data-filter="games">Games &amp; Interactive <span class="count-badge">22</span></button>
-                <button type="button" class="filter-pill" data-filter="ar-vr-sim">AR / VR &amp; Simulation <span class="count-badge">7</span></button>
-                <button type="button" class="filter-pill" data-filter="multiplayer">Multiplayer <span class="count-badge">2</span></button>
-                <button type="button" class="filter-pill" data-filter="personal">Personal Projects <span class="count-badge">11</span></button>
-                <button type="button" class="filter-pill" data-filter="opensource">Open Source Tools <span class="count-badge">7</span></button>
-            </div>
+    <!-- Right Stage: Multi-Window Floating Terminal Desktop -->
+    <div class="desktop-stage" id="desktop-stage">
+        <div id="desktop-windows-layer"></div>
 
-            <!-- Search and Status Bar -->
-            <div class="search-toolbar">
-                <div class="search-box">
-                    <i class="fas fa-search search-icon"></i>
-                    <input type="text" id="project-search" placeholder="Search by title, tech stack (e.g. Unity, VR, C#, Firebase, WebGL, ShaderGraph)..." autocomplete="off" spellcheck="false">
-                    <button type="button" id="clear-search" class="clear-search-btn" aria-label="Clear search">&times;</button>
-                </div>
-                <div class="results-count" id="results-count">
-                    Showing <strong id="visible-count">34</strong> of 34 projects
-                </div>
-            </div>
+        <!-- Parked Sections Repository -->
+        <div id="panel-park" hidden>
+
+                    <section class="view-panel is-active" id="panel-portfolio" aria-labelledby="pf-heading">
+                        <div class="view-header">
+                            <div>
+                                <h1 id="pf-heading" class="view-title">Engineering &amp; Game Development Portfolio</h1>
+                                <p class="view-subtitle">Select a category on the left tree or filter by keyword below</p>
+                            </div>
+                            <div class="breadcrumb-actions">
+                                <a href="https://drive.google.com/file/d/1Q7UuZsTk4Tj1moM01pC82HSBejHCvc-9/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="bc-btn">PDF &nearr;</a>
+                                <a href="https://docs.google.com/document/d/1Z-HN-c7AQY00pzjN1js00HZmzPowtKDe/edit?usp=sharing&ouid=117628878197036348511&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="bc-btn">DOCX &nearr;</a>
+                                <a href="print.html" target="_blank" rel="noopener noreferrer" class="bc-btn">Print &nearr;</a>
+                            </div>
+                        </div>
+
+                        <div class="pf-toolbar">
+                            <div class="search-box">
+                                <span class="search-prompt" aria-hidden="true">&gt;</span>
+                                <input type="text" id="pf-search" placeholder="Filter by title, tech stack (Unity, VR, C#, Firebase, WebGL)..." autocomplete="off" spellcheck="false" aria-label="Filter projects" />
+                                <kbd class="search-kbd" aria-hidden="true">/</kbd>
+                                <button type="button" id="pf-clear-search" class="clear-search-btn" aria-label="Clear search">&times;</button>
+                            </div>
+                            <div class="results-count" aria-live="polite">
+                                Showing <strong id="pf-visible-count">34</strong> of <span id="pf-total-count">34</span> projects
+                            </div>
+                        </div>
+
+                        <div class="projects-grid" id="pf-grid"></div>
+
+                        <div class="empty-state" id="pf-empty-state" style="display: none;">
+                            <h3>No matching projects found</h3>
+                            <p>Adjust your search terms or switch to All Projects in the left explorer.</p>
+                            <button type="button" class="btn btn-primary" id="pf-reset-filter">Reset Filters</button>
+                        </div>
+                    </section>
+
         </div>
-    </section>
 
-    <!-- Projects Grid Container -->
-    <main class="projects-main">
-        <div class="projects-grid" id="projects-grid"></div>
-        <div class="empty-state" id="empty-state" style="display: none;">
-            <i class="fas fa-folder-open empty-icon"></i>
-            <h3>No matching projects found</h3>
-            <p>Try adjusting your search terms or selecting a different category filter.</p>
-            <button type="button" class="btn-reset-filter" id="reset-filter-btn">Reset All Filters</button>
-        </div>
-    </main>
-
-    <!-- Fullscreen Lightbox Modal -->
-    <div id="lightbox-modal" class="lightbox-modal" aria-hidden="true" role="dialog">
-        <div class="lightbox-overlay"></div>
-        <div class="lightbox-container">
-            <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image">&times;</button>
-            <div class="lightbox-media-wrapper">
-                <img id="lightbox-img" src="" alt="Fullscreen screenshot" class="lightbox-img">
-                <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">&#10094;</button>
-                <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">&#10095;</button>
-            </div>
-            <div class="lightbox-caption">
-                <div class="lightbox-title" id="lightbox-title"></div>
-                <div class="lightbox-counter" id="lightbox-counter"></div>
+        <div class="desktop-launcher" id="desktop-launcher" aria-live="polite">
+            <div class="launcher-card">
+                <div class="launcher-cmd">&gt;_ all windows closed</div>
+                <p class="launcher-sub">Pick any item in the left dock or reopen Projects.</p>
+                <button type="button" class="btn btn-primary" id="win-relaunch-btn">Open Projects</button>
             </div>
         </div>
     </div>
+
+    <div id="ide-lightbox" class="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="ide-lightbox-title">
+        <div class="lightbox-overlay"></div>
+        <div class="lightbox-container">
+            <button type="button" class="lightbox-close" id="ide-lightbox-close" aria-label="Close gallery">&times;</button>
+            <div class="lightbox-media-wrapper">
+                <img id="ide-lightbox-img" src="" alt="Project screenshot" class="lightbox-img" />
+                <button type="button" class="lightbox-nav lightbox-prev" id="ide-lightbox-prev" aria-label="Previous screenshot">&#10094;</button>
+                <button type="button" class="lightbox-nav lightbox-next" id="ide-lightbox-next" aria-label="Next screenshot">&#10095;</button>
+            </div>
+            <div class="lightbox-caption">
+                <div class="lightbox-title" id="ide-lightbox-title"></div>
+                <div class="lightbox-counter" id="ide-lightbox-counter"></div>
+            </div>
+        </div>
+    </div>
+
 </body>
 </html>

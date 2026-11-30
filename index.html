@@ -3,84 +3,323 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HERGHYS // TERMINAL</title>
-    <meta name="description" content="Helmi Arghya Santosa (Herghys) — Unity Game Developer & C#/.NET Engineer." />
+    <title>Helmi Arghya Santosa (Herghys) — Unity Game Developer &amp; C#/.NET Engineer</title>
+    <meta name="description" content="Helmi Arghya Santosa (Herghys) — Unity Game Developer &amp; C#/.NET Engineer. 34 shipped projects across 2D/3D games, VR/AR simulations, and developer tools." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles/index.css" />
-    <script src="scripts/main.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles/tokens.css?v=17" />
+    <script>
+        window.HERGHYS_ROOT = '';
+        window.HERGHYS_INITIAL_VIEW = 'about:whoami';
+    </script>
+    <script src="scripts/term-shell.js?v=17" defer></script>
 </head>
-<body>
+<body class="ide-desktop">
 
-    <header class="term-bar">
-        <div class="term-bar-left">HERGHYS.GITHUB.IO</div>
-        <nav class="term-nav" aria-label="Primary">
-            <a href="portfolio/">[PORTFOLIO]</a>
-            <a href="resume/">[RESUME]</a>
-            <a href="PrivacyPolicyCollection/">[PRIVACY]</a>
-        </nav>
-    </header>
+    <canvas id="desktop-bg-canvas" class="desktop-bg-canvas" aria-hidden="true"></canvas>
 
-    <main class="term">
+    <!-- Permanently Docked Left Two-Column Navigation (Explorer + Content) -->
+    <div class="desktop-dock">
+        <div class="mobile-dock-bar">
+            <button type="button" class="mobile-tree-toggle" id="mobile-tree-toggle" aria-label="Toggle explorer and content navigation">
+                <span>&equiv;</span>
+                <span id="mobile-active-label">about/whoami</span>
+            </button>
+            <span class="ide-title">herghys@dev</span>
+        </div>
 
-        <section class="term-block" id="about">
-            <div class="cmd">&gt; whoami</div>
-            <div class="profile-row">
-                <img src="assets/photo/profile.jpeg" alt="Helmi Arghya Santosa" class="avatar" width="72" height="72" />
-                <dl class="kv">
-                    <dt>NAME</dt><dd>Helmi Arghya Santosa (herghys)</dd>
-                    <dt>ROLE</dt><dd>Unity Game Developer / C# .NET Engineer</dd>
-                    <dt>LOC</dt><dd>Tangerang, Indonesia</dd>
-                    <dt>EXP</dt><dd>7+ yrs &middot; 34 shipped (PC, Android, WebGL, HTC Vive, Meta Quest)</dd>
-                    <dt>EDU</dt><dd>Yogyakarta State University</dd>
-                </dl>
+        <div class="dock-rails-wrap" id="dock-rails-wrap">
+            <aside class="explorer-rail" aria-label="Explorer sections">
+                <div class="dock-brand-bar">
+                    <span><span class="dock-brand-prompt">herghys@dev</span>:~</span>
+                    <span class="term-win-tag">dock</span>
+                </div>
+                <div class="rail-hdr">
+                    <span>Explorer</span>
+                    <span class="rail-hdr-path">~/</span>
+                </div>
+                <nav class="explorer-nav" aria-label="Primary sections">
+                    <button type="button" class="explorer-item is-active" data-group="about">
+                        <span class="explorer-item-label"><span class="explorer-prefix">&gt;</span><span>About</span></span>
+                        <span class="explorer-badge">4</span>
+                    </button>
+                    <button type="button" class="explorer-item" data-group="portfolio">
+                        <span class="explorer-item-label"><span class="explorer-prefix">&gt;</span><span>Projects</span></span>
+                        <span class="explorer-badge">34</span>
+                    </button>
+                    <a class="explorer-item explorer-external" href="resume/" target="_blank" rel="noopener noreferrer" title="Opens Resume in a new browser tab">
+                        <span class="explorer-item-label"><span class="explorer-prefix">&gt;</span><span>Resume</span></span>
+                        <span class="explorer-badge">&nearr;</span>
+                    </a>
+                    <a class="explorer-item explorer-external" href="PrivacyPolicyCollection/" target="_blank" rel="noopener noreferrer" title="Opens Privacy Policy Collection in a new browser tab">
+                        <span class="explorer-item-label"><span class="explorer-prefix">&gt;</span><span>Privacy</span></span>
+                        <span class="explorer-badge">&nearr;</span>
+                    </a>
+                </nav>
+                <div class="sidebar-footer">
+                    <span class="sidebar-quick-title">External</span>
+                    <div class="sidebar-quick-links">
+                        <a href="https://github.com/herghys" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                        <a href="https://www.linkedin.com/in/herghys" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+                        <a href="https://steamcommunity.com/id/herghys" target="_blank" rel="noopener noreferrer">Steam &nearr;</a>
+                    </div>
+                </div>
+            </aside>
+
+            <aside class="content-rail" aria-label="Content sub-navigation">
+                <div class="rail-hdr">
+                    <span>Content</span>
+                    <span class="rail-hdr-path" id="content-rail-path">~/about</span>
+                </div>
+                <div class="content-tab-list" id="content-tab-list" role="tablist" aria-orientation="vertical" aria-label="Section windows"></div>
+                <div class="content-rail-footer">
+                    <span id="content-rail-count">4 items</span>
+                    <span>click opens window</span>
+                </div>
+            </aside>
+
+            <!-- Dynamic Level 3: Projects List in Selected Category (Only when Explorer = Projects) -->
+            <aside class="projects-rail" id="projects-rail" aria-label="Projects in selected category">
+                <div class="rail-hdr">
+                    <span>Items</span>
+                    <span class="rail-hdr-path" id="projects-rail-cat">All Projects</span>
+                </div>
+                <div class="rail-search-wrap">
+                    <input type="search" id="rail-project-search" class="rail-search-input" placeholder="&gt; filter titles/tech..." aria-label="Filter projects in category" autocomplete="off" spellcheck="false" />
+                    <button type="button" id="rail-grid-btn" class="rail-grid-btn">&gt; open category grid (34)</button>
+                </div>
+                <div class="content-tab-list" id="projects-rail-list" role="listbox" aria-label="Projects list"></div>
+                <div class="content-rail-footer">
+                    <span id="projects-rail-count">34 projects</span>
+                    <span>click opens window</span>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Right Stage: Multi-Window Floating Terminal Desktop -->
+    <div class="desktop-stage" id="desktop-stage">
+        <div id="desktop-windows-layer"></div>
+
+        <!-- Parked Sections Repository (Mounted into floating windows on demand) -->
+        <div id="panel-park" hidden>
+
+                    <!-- View 1: About -> WhoAmI (Shown First) -->
+                    <section class="view-panel is-active" id="panel-about-whoami" aria-labelledby="whoami-heading">
+                        <div class="view-header">
+                            <div>
+                                <h1 id="whoami-heading" class="view-title">
+                                    Helmi Arghya Santosa<span class="cursor-block" aria-hidden="true"></span>
+                                </h1>
+                                <p class="view-subtitle">Unity Game Developer &amp; C# / .NET Engineer &middot; Tangerang, Indonesia</p>
+                            </div>
+                        </div>
+
+                        <div class="whoami-grid">
+                            <div>
+                                <div class="about-prose">
+                                    <p>
+                                        I build 2D and 3D games, multiplayer VR training simulations, AR applications, and Windows/.NET developer utilities. Over the past 7+ years, I have shipped 34 projects across PC, Android, WebGL, HTC Vive Pro 2, and Meta Quest.
+                                    </p>
+                                    <p>
+                                        Currently working as a Unity Programmer at PT Falah Inovasi Teknologi on confidential multiplayer VR simulations, previously building mobile games and core SDK integrations at Newfemme Wanita Indonesia and Fomuo Games, and publishing independent releases and open-source tools under Herghys Studio.
+                                    </p>
+                                    <p>
+                                        I hold a Bachelor of Education (S.Pd) in Informatics Engineering Education from Yogyakarta State University, and focus day-to-day on clean C# architecture, gameplay systems, hardware calibration, and practical developer tooling.
+                                    </p>
+                                </div>
+
+                                <div class="btn-row">
+                                    <button type="button" class="btn btn-primary" data-view="portfolio:all">Browse 34 Projects &rarr;</button>
+                                    <button type="button" class="btn btn-secondary" data-view="about:highlights">View Highlights</button>
+                                    <button type="button" class="btn btn-ghost" data-view="about:contacts">Contacts</button>
+                                </div>
+                            </div>
+
+                            <aside class="about-side">
+                                <img src="assets/photo/profile.jpeg" alt="Helmi Arghya Santosa" class="about-photo" width="184" height="184" />
+                                <dl class="fact-list" aria-label="Quick facts">
+                                    <div class="fact-row">
+                                        <dt>Shipped</dt>
+                                        <dd>34 projects (24 commercial)</dd>
+                                    </div>
+                                    <div class="fact-row">
+                                        <dt>Experience</dt>
+                                        <dd>7+ years (5+ commercial)</dd>
+                                    </div>
+                                    <div class="fact-row">
+                                        <dt>Core Stack</dt>
+                                        <dd>Unity3D, C#, .NET, WPF</dd>
+                                    </div>
+                                    <div class="fact-row">
+                                        <dt>XR / Target</dt>
+                                        <dd>Vive Pro 2, Meta Quest, WebGL</dd>
+                                    </div>
+                                </dl>
+                            </aside>
+                        </div>
+                    </section>
+
+                    <!-- View 2: About -> Highlights -->
+                    <section class="view-panel" id="panel-about-highlights" aria-labelledby="hl-heading">
+                        <div class="view-header">
+                            <div>
+                                <h2 id="hl-heading" class="view-title">Selected Highlights</h2>
+                                <p class="view-subtitle">Click any thumbnail to inspect screenshots, or open all 34 projects</p>
+                            </div>
+                            <button type="button" class="btn btn-secondary" data-view="portfolio:all">All 34 Projects &rarr;</button>
+                        </div>
+
+                        <div id="about-highlights-list" class="highlights-list"></div>
+                    </section>
+
+                    <!-- View 3: About -> Experience -->
+                    <section class="view-panel" id="panel-about-experience" aria-labelledby="exp-heading">
+                        <div class="view-header">
+                            <div>
+                                <h2 id="exp-heading" class="view-title">Recent Experience</h2>
+                                <p class="view-subtitle">Commercial VR, mobile games, and independent studio releases</p>
+                            </div>
+                            <button type="button" class="btn btn-secondary" data-view="resume:all">Full Resume &rarr;</button>
+                        </div>
+
+                        <div class="roles-table">
+                            <div class="role-row">
+                                <div class="role-period">01/2025 &ndash; Present</div>
+                                <div>
+                                    <div class="role-name">Unity Programmer</div>
+                                    <div class="role-company">PT Falah Inovasi Teknologi &middot; Jakarta</div>
+                                </div>
+                                <div class="role-summary">High-fidelity 3D &amp; multiplayer VR disaster simulations for HTC Vive Pro 2 and Meta Quest, procedural scenarios, and localization.</div>
+                            </div>
+                            <div class="role-row">
+                                <div class="role-period">03/2022 &ndash; 08/2024</div>
+                                <div>
+                                    <div class="role-name">Game Developer (Unity)</div>
+                                    <div class="role-company">Newfemme Wanita Indonesia &middot; Jakarta</div>
+                                </div>
+                                <div class="role-summary">Built Cinda 3D avatar mobile game, authored GDDs, multithreaded HTTP clients, Firebase Analytics, and Google/Apple Sign-In extensions.</div>
+                            </div>
+                            <div class="role-row">
+                                <div class="role-period">06/2021 &ndash; Present</div>
+                                <div>
+                                    <div class="role-name">Independent Developer</div>
+                                    <div class="role-company">Herghys Studio &middot; Tangerang</div>
+                                </div>
+                                <div class="role-summary">Published Android arcade games on Google Play, built Vuforia AR apps, WPF desktop utilities, and open-source Unity packages.</div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- View 4: About -> Contacts -->
+                    <section class="view-panel" id="panel-about-contacts" aria-labelledby="contacts-heading">
+                        <div class="view-header">
+                            <div>
+                                <h2 id="contacts-heading" class="view-title">Contacts</h2>
+                                <p class="view-subtitle">Open to software engineering, Unity, and XR/VR opportunities</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-grid">
+                            <div class="contact-block">
+                                <div class="cb-label">Email</div>
+                                <div class="cb-value">
+                                    <a href="mailto:helmi.santosa1@gmail.com">helmi.santosa1@gmail.com</a>
+                                    <button type="button" class="copy-btn" id="copy-email-btn" data-copy="helmi.santosa1@gmail.com" aria-label="Copy email address">Copy</button>
+                                </div>
+                            </div>
+
+                            <div class="contact-block">
+                                <div class="cb-label">WhatsApp</div>
+                                <div class="cb-value">
+                                    <a href="https://wa.me/+6287771139889" target="_blank" rel="noopener noreferrer">+62 877-7113-9889 &nearr;</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-block">
+                                <div class="cb-label">Profiles</div>
+                                <div class="cb-value cb-links">
+                                    <a href="https://github.com/herghys" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                                    <a href="https://www.linkedin.com/in/herghys" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+                                    <a href="https://steamcommunity.com/id/herghys" target="_blank" rel="noopener noreferrer">Steam &nearr;</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-block">
+                                <div class="cb-label">Resume Downloads</div>
+                                <div class="cb-value cb-links">
+                                    <a href="resume/print.html" target="_blank" rel="noopener noreferrer">Print View &nearr;</a>
+                                    <a href="https://drive.google.com/file/d/1iT7R5urOa2Cy6RWLIghtDdZzuiWGCR9v/view?usp=sharing" target="_blank" rel="noopener noreferrer">PDF &nearr;</a>
+                                    <a href="https://docs.google.com/document/d/1N3R4xXBHJcCjPqwFFBBZQ4rzFi425tqI/edit?usp=sharing&ouid=117628878197036348511&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">DOCX &nearr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- View 5: Portfolio (Reworked to Match Left-Tree Terminal UI) -->
+                    <section class="view-panel" id="panel-portfolio" aria-labelledby="pf-heading">
+                        <div class="view-header">
+                            <div>
+                                <h2 id="pf-heading" class="view-title">Engineering &amp; Game Development Portfolio</h2>
+                                <p class="view-subtitle">Select a category on the left tree or filter by keyword below</p>
+                            </div>
+                            <div class="breadcrumb-actions">
+                                <a href="https://drive.google.com/file/d/1Q7UuZsTk4Tj1moM01pC82HSBejHCvc-9/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="bc-btn">PDF &nearr;</a>
+                                <a href="https://docs.google.com/document/d/1Z-HN-c7AQY00pzjN1js00HZmzPowtKDe/edit?usp=sharing&ouid=117628878197036348511&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="bc-btn">DOCX &nearr;</a>
+                                <a href="portfolio/print.html" target="_blank" rel="noopener noreferrer" class="bc-btn">Print &nearr;</a>
+                            </div>
+                        </div>
+
+                        <div class="pf-toolbar">
+                            <div class="search-box">
+                                <span class="search-prompt" aria-hidden="true">&gt;</span>
+                                <input type="text" id="pf-search" placeholder="Filter by title, tech stack (Unity, VR, C#, Firebase, WebGL)..." autocomplete="off" spellcheck="false" aria-label="Filter projects" />
+                                <kbd class="search-kbd" aria-hidden="true">/</kbd>
+                                <button type="button" id="pf-clear-search" class="clear-search-btn" aria-label="Clear search">&times;</button>
+                            </div>
+                            <div class="results-count" aria-live="polite">
+                                Showing <strong id="pf-visible-count">34</strong> of <span id="pf-total-count">34</span> projects
+                            </div>
+                        </div>
+
+                        <div class="projects-grid" id="pf-grid"></div>
+
+                        <div class="empty-state" id="pf-empty-state" style="display: none;">
+                            <h3>No matching projects found</h3>
+                            <p>Adjust your search terms or switch to All Projects in the left explorer.</p>
+                            <button type="button" class="btn btn-primary" id="pf-reset-filter">Reset Filters</button>
+                        </div>
+                    </section>
+
+        </div>
+
+        <!-- Desktop Empty-Stage Hint (when all windows closed) -->
+        <div class="desktop-launcher" id="desktop-launcher" aria-live="polite">
+            <div class="launcher-card">
+                <div class="launcher-cmd">&gt;_ all windows closed</div>
+                <p class="launcher-sub">Pick any item in the left dock or reopen WhoAmI.</p>
+                <button type="button" class="btn btn-primary" id="win-relaunch-btn">Open WhoAmI</button>
             </div>
-        </section>
+        </div>
+    </div>
 
-        <section class="term-block" id="projects">
-            <div class="cmd-row">
-                <span class="cmd">&gt; ls ./featured</span>
-                <a class="cmd-link" href="portfolio/">[OPEN ALL 34 &rarr;]</a>
+    <!-- Shared Lightbox Modal -->
+    <div id="ide-lightbox" class="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="ide-lightbox-title">
+        <div class="lightbox-overlay"></div>
+        <div class="lightbox-container">
+            <button type="button" class="lightbox-close" id="ide-lightbox-close" aria-label="Close gallery">&times;</button>
+            <div class="lightbox-media-wrapper">
+                <img id="ide-lightbox-img" src="" alt="Project screenshot" class="lightbox-img" />
+                <button type="button" class="lightbox-nav lightbox-prev" id="ide-lightbox-prev" aria-label="Previous screenshot">&#10094;</button>
+                <button type="button" class="lightbox-nav lightbox-next" id="ide-lightbox-next" aria-label="Next screenshot">&#10095;</button>
             </div>
-            <div id="featured-grid" class="term-list">
-                <div class="term-muted">loading...</div>
+            <div class="lightbox-caption">
+                <div class="lightbox-title" id="ide-lightbox-title"></div>
+                <div class="lightbox-counter" id="ide-lightbox-counter"></div>
             </div>
-        </section>
-
-        <section class="term-block" id="resume">
-            <div class="cmd">&gt; cat ./resume.txt</div>
-            <p class="term-text">
-                PT Falah Inovasi Teknologi (VR/Multiplayer) &middot; Newfemme (Unity/Mobile) &middot; Freelance (AR/Desktop/Web).
-            </p>
-            <div class="term-actions">
-                <a href="resume/">[WEB RESUME]</a>
-                <a href="resume/print.html" target="_blank" rel="noopener noreferrer">[PRINT VIEW]</a>
-                <a href="https://drive.google.com/file/d/1iT7R5urOa2Cy6RWLIghtDdZzuiWGCR9v/view?usp=sharing" target="_blank" rel="noopener noreferrer">[PDF]</a>
-                <a href="https://docs.google.com/document/d/1N3R4xXBHJcCjPqwFFBBZQ4rzFi425tqI/edit?usp=sharing&ouid=117628878197036348511&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">[DOCX]</a>
-            </div>
-        </section>
-
-        <section class="term-block" id="contact">
-            <div class="cmd">&gt; cat ./contact.txt</div>
-            <dl class="kv">
-                <dt>EMAIL</dt><dd><a href="mailto:helmi.santosa1@gmail.com">helmi.santosa1@gmail.com</a></dd>
-                <dt>WHATSAPP</dt><dd><a href="https://wa.me/+6287771139889" target="_blank" rel="noopener noreferrer">+62 877-7113-9889</a></dd>
-                <dt>LINKS</dt>
-                <dd class="term-actions">
-                    <a href="https://github.com/herghys" target="_blank" rel="noopener noreferrer">[GITHUB]</a>
-                    <a href="https://www.linkedin.com/in/herghys" target="_blank" rel="noopener noreferrer">[LINKEDIN]</a>
-                    <a href="https://steamcommunity.com/id/herghys" target="_blank" rel="noopener noreferrer">[STEAM]</a>
-                </dd>
-            </dl>
-        </section>
-
-    </main>
-
-    <footer class="term-footer">
-        <span>&copy; 2026 HELMI ARGHYA SANTOSA</span>
-        <a href="PrivacyPolicyCollection/">[PRIVACY POLICIES]</a>
-    </footer>
+        </div>
+    </div>
 
 </body>
 </html>

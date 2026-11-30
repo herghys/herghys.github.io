@@ -1249,7 +1249,7 @@
     {
         "title": "Periodic Table (Atomic)",
         "icon": "",
-        "description": "Interactive UI-based chemistry application and learning game built in Unity (uGUI) to visualize, explore, and test knowledge on chemical elements of the Periodic Table on mobile.",
+        "description": "Interactive UI-based chemistry application and learning game built in Unity (uGUI) and deployed to WebGL to visualize, explore, and test knowledge on chemical elements of the Periodic Table.",
         "projectTime": {
             "startDate": "June 2021",
             "endDate": "June 2021",
@@ -1264,7 +1264,7 @@
             "Unity3D",
             "C#",
             "Unity UI (uGUI)",
-            "Mobile App Development",
+            "WebGL",
             "Git"
         ],
         "repo": {
@@ -1272,8 +1272,9 @@
             "isPrivate": false
         },
         "store": {
-            "link": "",
-            "isAvailable": false
+            "link": "https://herghys-atomic.vercel.app/",
+            "isAvailable": true,
+            "buttonText": "Live Web App"
         },
         "screenshot": {
             "orientation": "landscape",

@@ -7,128 +7,105 @@
     <meta name="description" content="Resume of Helmi Arghya Santosa — Unity Game Developer and Software Engineer specializing in C#, 2D/3D games, VR simulations, and tools." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles/resume.css">
-    <script src="scripts/resume.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles/tokens.css?v=11" />
+    <link rel="stylesheet" href="styles/resume.css?v=11" />
+    <script src="scripts/resume.js?v=11" defer></script>
 </head>
 <body>
 
-    <!-- Top Navigation -->
-    <nav class="nav">
-        <a href="../" class="nav-brand">herghys<span>.</span></a>
-        <div class="nav-links">
+    <header class="resume-topbar">
+        <div class="resume-topbar-left">
+            <a class="bc-btn" href="../">&larr; Back to Explorer</a>
+            <span class="resume-topbar-title">Helmi Arghya Santosa &mdash; Curriculum Vitae</span>
+        </div>
+        <div class="resume-topbar-actions">
+            <button type="button" class="bc-btn" id="expand-all-btn">Expand All</button>
+            <button type="button" class="bc-btn" id="collapse-all-btn">Collapse All</button>
+            <a class="bc-btn" href="print.html">Print / Save PDF &rarr;</a>
+        </div>
+    </header>
+
+    <nav class="section-subnav" aria-label="Resume sections">
+        <div class="section-subnav-inner">
+            <span class="subnav-prefix">Sections:</span>
             <a href="#summary">Summary</a>
-            <a href="#experience">Professional Experience</a>
+            <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
-            <a href="#skills">Technical Skills</a>
-            <a href="#sdks">SDKs &amp; Networking</a>
+            <a href="#skills">Skills</a>
+            <a href="#sdks">SDKs</a>
             <a href="#education">Education</a>
             <a href="#certificate">Certificate</a>
         </div>
-        <a href="../portfolio/" class="nav-portfolio-btn">Portfolios &rarr;</a>
     </nav>
 
     <div class="container">
-        <!-- Left Sidebar -->
-        <aside class="sidebar">
-            <div id="resume-photo-container" class="profile-photo-container">
-                <img id="resume-profile-photo" src="../assets/photo/profile.jpeg" alt="Helmi Arghya Santosa" class="profile-pic">
+        <aside class="sidebar" aria-label="Profile details and links">
+            <div class="profile-photo-container" id="resume-photo-container">
+                <img id="resume-profile-photo" src="../assets/photo/profile.jpeg" alt="Helmi Arghya Santosa" class="profile-pic" width="104" height="104" />
             </div>
-
             <h1 class="sidebar-name">Helmi Arghya Santosa</h1>
-            <div class="sidebar-role">Unity Game Developer &bull; Software Engineer</div>
+            <div class="sidebar-role">Unity Game Developer &amp; C# / .NET Engineer</div>
             <div class="sidebar-location">Tangerang, Indonesia</div>
 
-            <hr class="sidebar-divider">
+            <hr class="sidebar-divider" />
 
-            <!-- Languages (Placed before Contacts) -->
-            <div class="sidebar-section">
-                <div class="sidebar-heading">Languages</div>
-                <ul class="language-list">
-                    <li class="lang-item">
-                        <span class="lang-name">Indonesian</span>
-                        <span class="lang-level">Native</span>
-                    </li>
-                    <li class="lang-item">
-                        <span class="lang-name">English</span>
-                        <span class="lang-level">Professional (570 TOEFL Like)</span>
-                    </li>
-                </ul>
+            <h2 class="sidebar-heading">Contact</h2>
+            <ul class="contact-list">
+                <li class="contact-item">
+                    <span class="contact-label">Email</span>
+                    <a class="contact-value" href="mailto:helmi.santosa1@gmail.com">helmi.santosa1@gmail.com</a>
+                </li>
+                <li class="contact-item">
+                    <span class="contact-label">Phone / WhatsApp</span>
+                    <span class="contact-value">+62 877-7113-9889</span>
+                </li>
+                <li class="contact-item">
+                    <span class="contact-label">Portfolio</span>
+                    <a class="contact-value" href="../portfolio/">herghys.github.io/portfolio</a>
+                </li>
+            </ul>
+
+            <hr class="sidebar-divider" />
+
+            <h2 class="sidebar-heading">Profiles</h2>
+            <div class="social-links">
+                <a class="social-pill" href="https://github.com/herghys" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                <a class="social-pill" href="https://www.linkedin.com/in/herghys" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+                <a class="social-pill" href="https://steamcommunity.com/id/herghys" target="_blank" rel="noopener noreferrer">Steam &nearr;</a>
             </div>
 
-            <hr class="sidebar-divider">
+            <hr class="sidebar-divider" />
 
-            <!-- Contact -->
-            <div class="sidebar-section">
-                <div class="sidebar-heading">Contact</div>
-                <ul class="contact-list">
-                    <li class="contact-item">
-                        <span class="contact-label">Email</span>
-                        <a class="contact-value" href="mailto:helmi.santosa1@gmail.com">helmi.santosa1@gmail.com</a>
-                    </li>
-                    <li class="contact-item">
-                        <span class="contact-label">WhatsApp</span>
-                        <a class="contact-value" href="https://wa.me/+6287771139889" target="_blank" rel="noopener noreferrer">+62 877-7113-9889</a>
-                    </li>
-                    <li class="contact-item">
-                        <span class="contact-label">Experience</span>
-                        <span class="contact-value">7+ Years (5+ Commercial)</span>
-                    </li>
-                </ul>
-            </div>
+            <h2 class="sidebar-heading">Languages</h2>
+            <ul class="language-list">
+                <li class="lang-item">
+                    <span class="lang-name">Indonesian</span>
+                    <span class="lang-level">Native</span>
+                </li>
+                <li class="lang-item">
+                    <span class="lang-name">English</span>
+                    <span class="lang-level">Professional Working</span>
+                </li>
+            </ul>
 
-            <hr class="sidebar-divider">
+            <hr class="sidebar-divider" />
 
-            <!-- Profiles -->
-            <div class="sidebar-section">
-                <div class="sidebar-heading">Profiles</div>
-                <div class="social-links">
-                    <a class="social-pill" href="https://www.linkedin.com/in/herghys" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a class="social-pill" href="https://github.com/herghys" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a class="social-pill" href="https://steamcommunity.com/id/herghys" target="_blank" rel="noopener noreferrer">Steam</a>
-                </div>
-            </div>
-
-            <hr class="sidebar-divider">
-
-            <!-- Downloads -->
-            <div class="sidebar-section">
-                <div class="sidebar-heading">Downloads</div>
-                <div class="download-links">
-                    <a class="btn-sidebar btn-primary" href="print.html" target="_blank" rel="noopener noreferrer">
-                        <span>Print / Text View</span>
-                        <span>&rarr;</span>
-                    </a>
-                    <a class="btn-sidebar" href="https://docs.google.com/document/d/1N3R4xXBHJcCjPqwFFBBZQ4rzFi425tqI/edit?usp=sharing&ouid=117628878197036348511&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">
-                        <span>Word (.docx)</span>
-                        <span>&nearr;</span>
-                    </a>
-                    <a class="btn-sidebar" href="https://drive.google.com/file/d/1iT7R5urOa2Cy6RWLIghtDdZzuiWGCR9v/view?usp=sharing" target="_blank" rel="noopener noreferrer">
-                        <span>Original PDF</span>
-                        <span>&nearr;</span>
-                    </a>
-                    <a class="btn-sidebar" href="../portfolio/">
-                        <span>Portfolios</span>
-                        <span>&rarr;</span>
-                    </a>
-                </div>
+            <h2 class="sidebar-heading">Document Downloads</h2>
+            <div class="download-links">
+                <a class="btn-sidebar" href="https://docs.google.com/document/d/1N3R4xXBHJcCjPqwFFBBZQ4rzFi425tqI/edit?usp=sharing&ouid=117628878197036348511&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">
+                    <span>Word (Google Docs)</span><span>&nearr;</span>
+                </a>
+                <a class="btn-sidebar" href="https://drive.google.com/file/d/1iT7R5urOa2Cy6RWLIghtDdZzuiWGCR9v/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                    <span>PDF (Google Drive)</span><span>&nearr;</span>
+                </a>
+                <a class="btn-sidebar" href="print.html">
+                    <span>Print / Save PDF View</span><span>&rarr;</span>
+                </a>
             </div>
         </aside>
 
-        <!-- Main Column -->
-        <main class="main">
-
-            <!-- Toolbar: Section Expansion Controls Only -->
-            <div class="resume-toolbar">
-                <div class="toolbar-status">
-                    <span class="status-dot"></span>
-                    <span>Curriculum Vitae</span>
-                </div>
-                <div class="toolbar-actions">
-                    <button type="button" class="btn-toggle" id="expand-all-btn">Expand All</button>
-                    <button type="button" class="btn-toggle" id="collapse-all-btn">Collapse All</button>
-                </div>
-            </div>
+        <main class="resume-content-host">
 
             <!-- 1. Summary -->
             <details class="resume-section" open id="summary">
@@ -615,7 +592,7 @@
                     </div>
 
                     <div class="projects-more-action">
-                        <a class="btn-more-projects" href="../portfolio/">Show More Projects (32 Total) &rarr;</a>
+                        <a class="btn-more-projects" href="../portfolio/" data-view="portfolio:all">Browse All Projects (34 Total) &rarr;</a>
                     </div>
                 </div>
             </details>

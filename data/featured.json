@@ -1,50 +1,42 @@
 [
   {
-    "title": "Pong Evolved",
-    "badge": "Mobile Game",
-    "description": "Action arcade mobile game with infinite dynamic levels, retro-modern aesthetic, particle effects, and integrated Google AdMob monetization.",
-    "technologies": ["Unity3D", "C#", "Google AdMob"],
-    "link": "https://play.google.com/store/apps/details?id=com.HerghysStudio.PongEvolved",
-    "linkText": "View on Google Play &rarr;"
-  },
-  {
-    "title": "Tap!",
-    "badge": "Mobile Game",
-    "description": "Fast-paced reflex and tapping arcade game for mobile, featuring responsive input mechanics, custom audio, and Google AdMob integration.",
-    "technologies": ["Unity3D", "C#", "Google AdMob"],
-    "link": "https://play.google.com/store/apps/details?id=com.HerghysStudio.Game.Tap",
-    "linkText": "View on Google Play &rarr;"
-  },
-  {
-    "title": "Linjun Nail Art",
-    "badge": "Web Platform",
-    "description": "Curated online showcase, product catalog, and digital lookbook for Linjun Nail Art & Eyelashes handmade press-on nail studio.",
-    "technologies": ["PHP / Laravel", "JavaScript", "Responsive Web"],
-    "link": "https://linjunnailart.com/",
-    "linkText": "Visit Website &rarr;"
-  },
-  {
     "title": "Cinda: Virtual Dress Up",
-    "badge": "Mobile / AI Game",
-    "description": "Commercial mobile game featuring 3D avatar generation from selfies, dress-up mechanics, asset bundle streaming, and real-world product rewards.",
-    "technologies": ["Unity3D", "Firebase Auth", "Google/Apple Sign-In"],
+    "badge": "Commercial · 3D Avatar",
+    "timeline": "2023–2024",
+    "description": "3D avatar generation from selfies, dress-up & AssetBundle streaming.",
+    "technologies": ["Unity3D", "C#", "Firebase"],
     "link": "https://play.google.com/store/apps/details?id=com.newfemmewanitaindonesia.cinda",
-    "linkText": "View on Google Play &rarr;"
+    "linkText": "Google Play",
+    "screenshot": { "folder": "cinda", "ext": "png", "count": 20 }
   },
   {
     "title": "Duckie Bubble",
     "badge": "Telegram WebApp",
-    "description": "Bubble shooter game integrated into Telegram Bot WebApps with custom REST API client and WebGL wrapper bridge.",
-    "technologies": ["Unity WebGL", "Telegram API", "JSLib / JS"],
+    "timeline": "2024",
+    "description": "Unity WebGL bubble shooter inside Telegram Bot via REST & JSLib bridge.",
+    "technologies": ["Unity WebGL", "JSLib", "REST API"],
     "link": "https://t.me/DuckieLandBot/DuckieBubbles/",
-    "linkText": "Play on Telegram &rarr;"
+    "linkText": "Telegram",
+    "screenshot": { "folder": "duckybubble", "ext": "jpg", "count": 9 }
   },
   {
-    "title": "Keystore Helper",
-    "badge": "Desktop Tool",
-    "description": "Windows desktop application (WPF) to streamline Android Keystore generation and extract SHA-1 and SHA-256 certificate fingerprints.",
-    "technologies": ["C#", "WPF", ".NET"],
-    "link": "https://github.com/herghys/Keystore-Helper",
-    "linkText": "View on GitHub &rarr;"
+    "title": "Fortune Hunter",
+    "badge": "Open Source · 2D Game",
+    "timeline": "2020",
+    "description": "2D dungeon action-adventure with tilemap combat and AI patrols.",
+    "technologies": ["Unity2D", "C#", "Tilemap"],
+    "link": "https://github.com/herghys/FortuneHunter",
+    "linkText": "GitHub",
+    "screenshot": { "folder": "fortunehunter", "ext": "jpg", "count": 10 }
+  },
+  {
+    "title": "Periodic Table (Atomic)",
+    "badge": "Open Source · WebGL",
+    "timeline": "2021",
+    "description": "Interactive Unity WebGL chemistry app and quiz for exploring Periodic Table elements.",
+    "technologies": ["Unity WebGL", "uGUI", "C#"],
+    "link": "https://herghys-atomic.vercel.app/",
+    "linkText": "Live App",
+    "screenshot": { "folder": "periodictable", "ext": "png", "count": 3 }
   }
 ]
