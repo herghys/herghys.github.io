@@ -425,7 +425,7 @@
             "buttonText": "Play on Telegram"
         },
         "screenshot": {
-            "orientation": "landscape",
+            "orientation": "portrait",
             "path": "duckybubble",
             "images": [
                 1,

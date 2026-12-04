@@ -805,8 +805,22 @@ details.role-card[open] > summary.role-header .chevron-sm {
 }
 
 @media (max-width: 640px) {
+  .resume-topbar {
+    padding: 10px 14px;
+    gap: 8px;
+  }
+
+  .resume-topbar-title {
+    display: none;
+  }
+
+  .resume-topbar-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
   .section-subnav-inner {
-    padding: 8px 16px;
+    padding: 8px 14px;
   }
 
   .section-body {

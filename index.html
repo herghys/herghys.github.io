@@ -3,323 +3,339 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Helmi Arghya Santosa (Herghys) — Unity Game Developer &amp; C#/.NET Engineer</title>
-    <meta name="description" content="Helmi Arghya Santosa (Herghys) — Unity Game Developer &amp; C#/.NET Engineer. 34 shipped projects across 2D/3D games, VR/AR simulations, and developer tools." />
+    <title>Helmi Arghya Santosa — Unity Game Developer &amp; Software Engineer</title>
+    <meta name="description" content="Curriculum Vitae of Helmi Arghya Santosa (Herghys) — Unity Game Developer &amp; C#/.NET Engineer specializing in 2D/3D games, VR/AR simulations, and developer tools." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles/tokens.css?v=17" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles/cv.css" />
     <script>
-        window.HERGHYS_ROOT = '';
-        window.HERGHYS_INITIAL_VIEW = 'about:whoami';
+        (function () {
+            var t = localStorage.getItem('herghys_theme') || 'dark';
+            if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+        })();
     </script>
-    <script src="scripts/term-shell.js?v=17" defer></script>
 </head>
-<body class="ide-desktop">
+<body>
 
-    <canvas id="desktop-bg-canvas" class="desktop-bg-canvas" aria-hidden="true"></canvas>
-
-    <!-- Permanently Docked Left Two-Column Navigation (Explorer + Content) -->
-    <div class="desktop-dock">
-        <div class="mobile-dock-bar">
-            <button type="button" class="mobile-tree-toggle" id="mobile-tree-toggle" aria-label="Toggle explorer and content navigation">
-                <span>&equiv;</span>
-                <span id="mobile-active-label">about/whoami</span>
-            </button>
-            <span class="ide-title">herghys@dev</span>
+    <header class="site-nav">
+        <div class="site-nav-inner">
+            <a href="#top" class="site-brand">Helmi Arghya Santosa</a>
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+            <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="portfolio/">Portfolio</a>
+                <a href="PrivacyPolicyCollection/">Privacy Policies</a>
+                <button type="button" class="btn-print" id="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme"></button>
+            </nav>
         </div>
+    </header>
 
-        <div class="dock-rails-wrap" id="dock-rails-wrap">
-            <aside class="explorer-rail" aria-label="Explorer sections">
-                <div class="dock-brand-bar">
-                    <span><span class="dock-brand-prompt">herghys@dev</span>:~</span>
-                    <span class="term-win-tag">dock</span>
+    <main id="top" class="cv-container">
+        <div class="cv-split">
+        <aside class="cv-sidebar">
+        <section class="cv-header" aria-label="Introduction">
+            <img src="assets/photo/profile.jpeg" alt="Helmi Arghya Santosa" class="cv-avatar" width="88" height="88" />
+            <h1 class="cv-name">Helmi Arghya Santosa</h1>
+            <p class="cv-role">Unity Game Developer &amp; C# / .NET Software Engineer</p>
+            <div class="cv-contact-row">
+                <span class="cv-contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Tangerang 15151, Indonesia
+                </span>
+                <a href="mailto:helmi.santosa1@gmail.com" class="cv-contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    helmi.santosa1@gmail.com
+                </a>
+                <a href="tel:+6287771139889" class="cv-contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    +62 877-7113-9889
+                </a>
+                <a href="https://www.linkedin.com/in/herghys/" target="_blank" rel="noopener noreferrer" class="cv-contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                    LinkedIn
+                </a>
+                <a href="https://github.com/herghys" target="_blank" rel="noopener noreferrer" class="cv-contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                    GitHub
+                </a>
+            </div>
+            <p class="cv-summary">
+                Unity developer building 2D and 3D games, VR training simulations, AR applications, and C#/.NET desktop utilities. Focused on clean, maintainable architecture, reliable performance, and responsive player experiences.
+            </p>
+            <div class="cv-doc-section" style="margin-top: 1.25rem;">
+                <div style="font-size: 0.78125rem; font-weight: 600; color: var(--text-muted); margin-bottom: 0.5rem;">Resume File</div>
+                <div class="cv-doc-actions" style="margin-top: 0;">
+                    <a href="https://docs.google.com/document/d/1N3R4xXBHJcCjPqwFFBBZQ4rzFi425tqI/edit?usp=sharing&ouid=117628878197036348511&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="cv-doc-btn">Word (Google Docs)</a>
+                    <a href="https://drive.google.com/file/d/1iT7R5urOa2Cy6RWLIghtDdZzuiWGCR9v/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cv-doc-btn">PDF (Drive)</a>
                 </div>
-                <div class="rail-hdr">
-                    <span>Explorer</span>
-                    <span class="rail-hdr-path">~/</span>
+            </div>
+            <nav class="cv-side-nav" aria-label="Section navigation">
+                <a href="#experience">Professional Experience</a>
+                <a href="#skills">Technical Skills</a>
+                <a href="#projects">Selected Projects</a>
+                <a href="#education">Education &amp; Certifications</a>
+            </nav>
+        </section>
+        </aside>
+
+        <div class="cv-main">
+
+        <details id="experience" class="cv-section" open>
+            <summary class="section-heading">
+                <span class="section-heading-title">Professional Experience</span>
+            </summary>
+            <div class="exp-list">
+
+                <details class="exp-item" open>
+                    <summary class="exp-summary">
+                        <div class="exp-item-head">
+                            <h3 class="exp-role">Unity Programmer</h3>
+                            <span class="exp-date">01/2025 – Present</span>
+                        </div>
+                        <div class="exp-company">PT. Falah Inovasi Teknologi &middot; Jakarta, Indonesia</div>
+                    </summary>
+                    <ul class="exp-bullets">
+                        <li>Engineer 3D and VR simulation applications in Unity3D, developing modular physics-driven simulation systems and real-time trajectory calculation mechanics.</li>
+                        <li>Develop immersive VR training simulations with dedicated hardware support for HTC Vive Pro 2 and Meta Quest headsets.</li>
+                        <li>Implement procedural generation systems and dynamic event sequencing for interactive VR disaster simulation scenarios, serving as system integrator on <em>VR Simulasi Bencana</em>.</li>
+                        <li>Architect local save/load data persistence for standalone offline sessions alongside real-time networked multiplayer simulation systems.</li>
+                        <li>Build custom modular UI systems and implement multi-language internationalization using the Unity Localization package.</li>
+                    </ul>
+                </details>
+
+                <details class="exp-item">
+                    <summary class="exp-summary">
+                        <div class="exp-item-head">
+                            <h3 class="exp-role">Game Developer (Unity Developer)</h3>
+                            <span class="exp-date">03/2022 – 08/2024</span>
+                        </div>
+                        <div class="exp-company">Newfemme Wanita Indonesia &middot; Jakarta, Indonesia</div>
+                    </summary>
+                    <ul class="exp-bullets">
+                        <li>Engineered core gameplay and client systems for commercial mobile releases including the Newfemme mobile application and <em>Cinda: Virtual Dress Up</em>.</li>
+                        <li>Authored technical Game Design Documents (GDD) defining game loops, economy balance, avatar customization mechanics, and asset pipelines.</li>
+                        <li>Implemented an asynchronous HTTP networking architecture in C# using multithreading, resolving main-thread hitching during heavy asset loading and network calls.</li>
+                        <li>Integrated enterprise authentication SDKs (Google Sign-In, Apple Sign-In, Facebook SDK) and automated telemetry via Firebase Analytics.</li>
+                        <li>Built Unity AssetBundle streaming handlers and deep-linking integrations to dynamically deliver remote 3D models and character assets.</li>
+                        <li>Conducted regular profiling and memory leak debugging with Unity Profiler and Visual Studio Debugger, reducing memory footprints by 25%.</li>
+                    </ul>
+                </details>
+
+                <details class="exp-item">
+                    <summary class="exp-summary">
+                        <div class="exp-item-head">
+                            <h3 class="exp-role">Game &amp; Software Developer (Independent)</h3>
+                            <span class="exp-date">06/2021 – Present</span>
+                        </div>
+                        <div class="exp-company">Herghys Studio &middot; Tangerang, Indonesia</div>
+                    </summary>
+                    <ul class="exp-bullets">
+                        <li>Designed and programmed mobile games on Google Play, including <em>Pong Evolved</em>, <em>Tap!</em>, and <em>Tap But Colored</em>, with Google AdMob monetization.</li>
+                        <li>Developed Augmented Reality (AR) mobile applications utilizing Vuforia SDK with planar image tracking and interactive 3D media rendering.</li>
+                        <li>Built open-source desktop software utilities in WPF and Windows Forms, including <em>Keystore Helper</em> (Android keystore generator &amp; SHA-1/SHA-256 extractor).</li>
+                        <li>Authored and open-sourced modular Unity packages, including <em>Unity 2D Extensions</em>, <em>Unity Linq Extension</em>, and a decoupled <em>Audio Manager</em>.</li>
+                    </ul>
+                </details>
+
+                <details class="exp-item">
+                    <summary class="exp-summary">
+                        <div class="exp-item-head">
+                            <h3 class="exp-role">Freelance Game Developer</h3>
+                            <span class="exp-date">06/2023 – 08/2023</span>
+                        </div>
+                        <div class="exp-company">PT Teknoreka Inovasi Nusantara &middot; Remote</div>
+                    </summary>
+                    <ul class="exp-bullets">
+                        <li>Developed 2D WebGL educational games (<em>SiMurda Edugame</em>, <em>Eksponen Edugame</em>, <em>Petualangan Qori</em>) with interactive quizzes and storytelling mechanics.</li>
+                        <li>Connected client-side WebGL builds to backend REST APIs for score reporting and global leaderboard rankings, validated with Postman.</li>
+                        <li>Optimized WebGL asset bundles and compression settings to ensure fast initial page loads over constrained internet connections.</li>
+                    </ul>
+                </details>
+
+                <details class="exp-item">
+                    <summary class="exp-summary">
+                        <div class="exp-item-head">
+                            <h3 class="exp-role">Game Developer</h3>
+                            <span class="exp-date">02/2023 – 06/2023</span>
+                        </div>
+                        <div class="exp-company">Fomuo Games &middot; Jakarta, Indonesia</div>
+                    </summary>
+                    <ul class="exp-bullets">
+                        <li>Developed and reskinned casual 2D mobile titles (<em>Candies Land</em>, <em>Baker Pro</em>, <em>Blush Tales</em>, <em>Blush Crush</em>, <em>Crossy Cube</em>) and Windows 3D prototypes (<em>Tiny Crash</em>, <em>Sky Racer</em>).</li>
+                        <li>Created modular Google and Apple Sign-In packages in C# with Firebase Authentication backend integration.</li>
+                        <li>Developed custom HTML5/WebGL wrapper templates and JSLib bridges for browser and mobile compatibility.</li>
+                    </ul>
+                </details>
+
+                <details class="exp-item">
+                    <summary class="exp-summary">
+                        <div class="exp-item-head">
+                            <h3 class="exp-role">Software Developer Intern</h3>
+                            <span class="exp-date">07/2018 – 08/2018</span>
+                        </div>
+                        <div class="exp-company">Run System - PT. Global Sukses Solusi &middot; Yogyakarta, Indonesia</div>
+                    </summary>
+                    <ul class="exp-bullets">
+                        <li>Engineered an industrial high-temperature monitoring device using Arduino microcontrollers and temperature sensors.</li>
+                        <li>Built a companion desktop monitoring GUI in C# (Windows Forms) connected to a MySQL database for real-time telemetry logging.</li>
+                    </ul>
+                </details>
+
+            </div>
+        </details>
+
+        <details id="skills" class="cv-section" open>
+            <summary class="section-heading">
+                <span class="section-heading-title">Technical Skills</span>
+            </summary>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3 class="skill-label">Languages</h3>
+                    <p class="skill-items">C#, VB.NET, Java, Python, SQL, JavaScript, HTML5/CSS3, Arduino (C++)</p>
                 </div>
-                <nav class="explorer-nav" aria-label="Primary sections">
-                    <button type="button" class="explorer-item is-active" data-group="about">
-                        <span class="explorer-item-label"><span class="explorer-prefix">&gt;</span><span>About</span></span>
-                        <span class="explorer-badge">4</span>
-                    </button>
-                    <button type="button" class="explorer-item" data-group="portfolio">
-                        <span class="explorer-item-label"><span class="explorer-prefix">&gt;</span><span>Projects</span></span>
-                        <span class="explorer-badge">34</span>
-                    </button>
-                    <a class="explorer-item explorer-external" href="resume/" target="_blank" rel="noopener noreferrer" title="Opens Resume in a new browser tab">
-                        <span class="explorer-item-label"><span class="explorer-prefix">&gt;</span><span>Resume</span></span>
-                        <span class="explorer-badge">&nearr;</span>
-                    </a>
-                    <a class="explorer-item explorer-external" href="PrivacyPolicyCollection/" target="_blank" rel="noopener noreferrer" title="Opens Privacy Policy Collection in a new browser tab">
-                        <span class="explorer-item-label"><span class="explorer-prefix">&gt;</span><span>Privacy</span></span>
-                        <span class="explorer-badge">&nearr;</span>
-                    </a>
-                </nav>
-                <div class="sidebar-footer">
-                    <span class="sidebar-quick-title">External</span>
-                    <div class="sidebar-quick-links">
-                        <a href="https://github.com/herghys" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
-                        <a href="https://www.linkedin.com/in/herghys" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
-                        <a href="https://steamcommunity.com/id/herghys" target="_blank" rel="noopener noreferrer">Steam &nearr;</a>
+                <div class="skill-group">
+                    <h3 class="skill-label">Engines &amp; Frameworks</h3>
+                    <p class="skill-items">Unity3D (2018 – Unity 6), Unity Localization, SteamVR, Vuforia AR SDK, Ready Player Me SDK, .NET Core, .NET Framework, Windows Forms, WPF</p>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-label">VR &amp; Hardware Platforms</h3>
+                    <p class="skill-items">HTC Vive Pro 2, Meta Quest (Quest 2 / 3 / Pro), SteamVR SDK</p>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-label">Architecture &amp; Gameplay</h3>
+                    <p class="skill-items">Object-Oriented Design (OOD), State Machines, Object Pooling, Event-Driven Architecture, C# Multithreading, Shader Graph, Cinemachine, URP, Vehicle Physics</p>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-label">Networking &amp; APIs</h3>
+                    <p class="skill-items">RESTful APIs, UnityWebRequest, JSON Serialization, Mirror Networking, Netcode for GameObjects, Telegram API</p>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-label">SDKs &amp; Tooling</h3>
+                    <p class="skill-items">Firebase (Auth, Analytics, Messaging), Google/Apple/Facebook Sign-In, AdMob, Unity IAP, Git, Visual Studio, Postman, Android Studio, Unity Profiler, Figma</p>
+                </div>
+            </div>
+        </details>
+
+        <details id="projects" class="cv-section" open>
+            <summary class="section-heading">
+                <span class="section-heading-title">Selected Projects</span>
+                <a href="portfolio/" class="section-sublink">View all 34 projects &rarr;</a>
+            </summary>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-head">
+                        <h3 class="project-title">VR Simulasi Bencana</h3>
+                        <span class="project-tag">Unity VR &middot; Multiplayer</span>
                     </div>
-                </div>
-            </aside>
-
-            <aside class="content-rail" aria-label="Content sub-navigation">
-                <div class="rail-hdr">
-                    <span>Content</span>
-                    <span class="rail-hdr-path" id="content-rail-path">~/about</span>
-                </div>
-                <div class="content-tab-list" id="content-tab-list" role="tablist" aria-orientation="vertical" aria-label="Section windows"></div>
-                <div class="content-rail-footer">
-                    <span id="content-rail-count">4 items</span>
-                    <span>click opens window</span>
-                </div>
-            </aside>
-
-            <!-- Dynamic Level 3: Projects List in Selected Category (Only when Explorer = Projects) -->
-            <aside class="projects-rail" id="projects-rail" aria-label="Projects in selected category">
-                <div class="rail-hdr">
-                    <span>Items</span>
-                    <span class="rail-hdr-path" id="projects-rail-cat">All Projects</span>
-                </div>
-                <div class="rail-search-wrap">
-                    <input type="search" id="rail-project-search" class="rail-search-input" placeholder="&gt; filter titles/tech..." aria-label="Filter projects in category" autocomplete="off" spellcheck="false" />
-                    <button type="button" id="rail-grid-btn" class="rail-grid-btn">&gt; open category grid (34)</button>
-                </div>
-                <div class="content-tab-list" id="projects-rail-list" role="listbox" aria-label="Projects list"></div>
-                <div class="content-rail-footer">
-                    <span id="projects-rail-count">34 projects</span>
-                    <span>click opens window</span>
-                </div>
-            </aside>
-        </div>
-    </div>
-
-    <!-- Right Stage: Multi-Window Floating Terminal Desktop -->
-    <div class="desktop-stage" id="desktop-stage">
-        <div id="desktop-windows-layer"></div>
-
-        <!-- Parked Sections Repository (Mounted into floating windows on demand) -->
-        <div id="panel-park" hidden>
-
-                    <!-- View 1: About -> WhoAmI (Shown First) -->
-                    <section class="view-panel is-active" id="panel-about-whoami" aria-labelledby="whoami-heading">
-                        <div class="view-header">
-                            <div>
-                                <h1 id="whoami-heading" class="view-title">
-                                    Helmi Arghya Santosa<span class="cursor-block" aria-hidden="true"></span>
-                                </h1>
-                                <p class="view-subtitle">Unity Game Developer &amp; C# / .NET Engineer &middot; Tangerang, Indonesia</p>
-                            </div>
-                        </div>
-
-                        <div class="whoami-grid">
-                            <div>
-                                <div class="about-prose">
-                                    <p>
-                                        I build 2D and 3D games, multiplayer VR training simulations, AR applications, and Windows/.NET developer utilities. Over the past 7+ years, I have shipped 34 projects across PC, Android, WebGL, HTC Vive Pro 2, and Meta Quest.
-                                    </p>
-                                    <p>
-                                        Currently working as a Unity Programmer at PT Falah Inovasi Teknologi on confidential multiplayer VR simulations, previously building mobile games and core SDK integrations at Newfemme Wanita Indonesia and Fomuo Games, and publishing independent releases and open-source tools under Herghys Studio.
-                                    </p>
-                                    <p>
-                                        I hold a Bachelor of Education (S.Pd) in Informatics Engineering Education from Yogyakarta State University, and focus day-to-day on clean C# architecture, gameplay systems, hardware calibration, and practical developer tooling.
-                                    </p>
-                                </div>
-
-                                <div class="btn-row">
-                                    <button type="button" class="btn btn-primary" data-view="portfolio:all">Browse 34 Projects &rarr;</button>
-                                    <button type="button" class="btn btn-secondary" data-view="about:highlights">View Highlights</button>
-                                    <button type="button" class="btn btn-ghost" data-view="about:contacts">Contacts</button>
-                                </div>
-                            </div>
-
-                            <aside class="about-side">
-                                <img src="assets/photo/profile.jpeg" alt="Helmi Arghya Santosa" class="about-photo" width="184" height="184" />
-                                <dl class="fact-list" aria-label="Quick facts">
-                                    <div class="fact-row">
-                                        <dt>Shipped</dt>
-                                        <dd>34 projects (24 commercial)</dd>
-                                    </div>
-                                    <div class="fact-row">
-                                        <dt>Experience</dt>
-                                        <dd>7+ years (5+ commercial)</dd>
-                                    </div>
-                                    <div class="fact-row">
-                                        <dt>Core Stack</dt>
-                                        <dd>Unity3D, C#, .NET, WPF</dd>
-                                    </div>
-                                    <div class="fact-row">
-                                        <dt>XR / Target</dt>
-                                        <dd>Vive Pro 2, Meta Quest, WebGL</dd>
-                                    </div>
-                                </dl>
-                            </aside>
-                        </div>
-                    </section>
-
-                    <!-- View 2: About -> Highlights -->
-                    <section class="view-panel" id="panel-about-highlights" aria-labelledby="hl-heading">
-                        <div class="view-header">
-                            <div>
-                                <h2 id="hl-heading" class="view-title">Selected Highlights</h2>
-                                <p class="view-subtitle">Click any thumbnail to inspect screenshots, or open all 34 projects</p>
-                            </div>
-                            <button type="button" class="btn btn-secondary" data-view="portfolio:all">All 34 Projects &rarr;</button>
-                        </div>
-
-                        <div id="about-highlights-list" class="highlights-list"></div>
-                    </section>
-
-                    <!-- View 3: About -> Experience -->
-                    <section class="view-panel" id="panel-about-experience" aria-labelledby="exp-heading">
-                        <div class="view-header">
-                            <div>
-                                <h2 id="exp-heading" class="view-title">Recent Experience</h2>
-                                <p class="view-subtitle">Commercial VR, mobile games, and independent studio releases</p>
-                            </div>
-                            <button type="button" class="btn btn-secondary" data-view="resume:all">Full Resume &rarr;</button>
-                        </div>
-
-                        <div class="roles-table">
-                            <div class="role-row">
-                                <div class="role-period">01/2025 &ndash; Present</div>
-                                <div>
-                                    <div class="role-name">Unity Programmer</div>
-                                    <div class="role-company">PT Falah Inovasi Teknologi &middot; Jakarta</div>
-                                </div>
-                                <div class="role-summary">High-fidelity 3D &amp; multiplayer VR disaster simulations for HTC Vive Pro 2 and Meta Quest, procedural scenarios, and localization.</div>
-                            </div>
-                            <div class="role-row">
-                                <div class="role-period">03/2022 &ndash; 08/2024</div>
-                                <div>
-                                    <div class="role-name">Game Developer (Unity)</div>
-                                    <div class="role-company">Newfemme Wanita Indonesia &middot; Jakarta</div>
-                                </div>
-                                <div class="role-summary">Built Cinda 3D avatar mobile game, authored GDDs, multithreaded HTTP clients, Firebase Analytics, and Google/Apple Sign-In extensions.</div>
-                            </div>
-                            <div class="role-row">
-                                <div class="role-period">06/2021 &ndash; Present</div>
-                                <div>
-                                    <div class="role-name">Independent Developer</div>
-                                    <div class="role-company">Herghys Studio &middot; Tangerang</div>
-                                </div>
-                                <div class="role-summary">Published Android arcade games on Google Play, built Vuforia AR apps, WPF desktop utilities, and open-source Unity packages.</div>
-                            </div>
-                        </div>
-                    </section>
-
-                    <!-- View 4: About -> Contacts -->
-                    <section class="view-panel" id="panel-about-contacts" aria-labelledby="contacts-heading">
-                        <div class="view-header">
-                            <div>
-                                <h2 id="contacts-heading" class="view-title">Contacts</h2>
-                                <p class="view-subtitle">Open to software engineering, Unity, and XR/VR opportunities</p>
-                            </div>
-                        </div>
-
-                        <div class="contact-grid">
-                            <div class="contact-block">
-                                <div class="cb-label">Email</div>
-                                <div class="cb-value">
-                                    <a href="mailto:helmi.santosa1@gmail.com">helmi.santosa1@gmail.com</a>
-                                    <button type="button" class="copy-btn" id="copy-email-btn" data-copy="helmi.santosa1@gmail.com" aria-label="Copy email address">Copy</button>
-                                </div>
-                            </div>
-
-                            <div class="contact-block">
-                                <div class="cb-label">WhatsApp</div>
-                                <div class="cb-value">
-                                    <a href="https://wa.me/+6287771139889" target="_blank" rel="noopener noreferrer">+62 877-7113-9889 &nearr;</a>
-                                </div>
-                            </div>
-
-                            <div class="contact-block">
-                                <div class="cb-label">Profiles</div>
-                                <div class="cb-value cb-links">
-                                    <a href="https://github.com/herghys" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
-                                    <a href="https://www.linkedin.com/in/herghys" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
-                                    <a href="https://steamcommunity.com/id/herghys" target="_blank" rel="noopener noreferrer">Steam &nearr;</a>
-                                </div>
-                            </div>
-
-                            <div class="contact-block">
-                                <div class="cb-label">Resume Downloads</div>
-                                <div class="cb-value cb-links">
-                                    <a href="resume/print.html" target="_blank" rel="noopener noreferrer">Print View &nearr;</a>
-                                    <a href="https://drive.google.com/file/d/1iT7R5urOa2Cy6RWLIghtDdZzuiWGCR9v/view?usp=sharing" target="_blank" rel="noopener noreferrer">PDF &nearr;</a>
-                                    <a href="https://docs.google.com/document/d/1N3R4xXBHJcCjPqwFFBBZQ4rzFi425tqI/edit?usp=sharing&ouid=117628878197036348511&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">DOCX &nearr;</a>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-
-                    <!-- View 5: Portfolio (Reworked to Match Left-Tree Terminal UI) -->
-                    <section class="view-panel" id="panel-portfolio" aria-labelledby="pf-heading">
-                        <div class="view-header">
-                            <div>
-                                <h2 id="pf-heading" class="view-title">Engineering &amp; Game Development Portfolio</h2>
-                                <p class="view-subtitle">Select a category on the left tree or filter by keyword below</p>
-                            </div>
-                            <div class="breadcrumb-actions">
-                                <a href="https://drive.google.com/file/d/1Q7UuZsTk4Tj1moM01pC82HSBejHCvc-9/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="bc-btn">PDF &nearr;</a>
-                                <a href="https://docs.google.com/document/d/1Z-HN-c7AQY00pzjN1js00HZmzPowtKDe/edit?usp=sharing&ouid=117628878197036348511&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="bc-btn">DOCX &nearr;</a>
-                                <a href="portfolio/print.html" target="_blank" rel="noopener noreferrer" class="bc-btn">Print &nearr;</a>
-                            </div>
-                        </div>
-
-                        <div class="pf-toolbar">
-                            <div class="search-box">
-                                <span class="search-prompt" aria-hidden="true">&gt;</span>
-                                <input type="text" id="pf-search" placeholder="Filter by title, tech stack (Unity, VR, C#, Firebase, WebGL)..." autocomplete="off" spellcheck="false" aria-label="Filter projects" />
-                                <kbd class="search-kbd" aria-hidden="true">/</kbd>
-                                <button type="button" id="pf-clear-search" class="clear-search-btn" aria-label="Clear search">&times;</button>
-                            </div>
-                            <div class="results-count" aria-live="polite">
-                                Showing <strong id="pf-visible-count">34</strong> of <span id="pf-total-count">34</span> projects
-                            </div>
-                        </div>
-
-                        <div class="projects-grid" id="pf-grid"></div>
-
-                        <div class="empty-state" id="pf-empty-state" style="display: none;">
-                            <h3>No matching projects found</h3>
-                            <p>Adjust your search terms or switch to All Projects in the left explorer.</p>
-                            <button type="button" class="btn btn-primary" id="pf-reset-filter">Reset Filters</button>
-                        </div>
-                    </section>
-
-        </div>
-
-        <!-- Desktop Empty-Stage Hint (when all windows closed) -->
-        <div class="desktop-launcher" id="desktop-launcher" aria-live="polite">
-            <div class="launcher-card">
-                <div class="launcher-cmd">&gt;_ all windows closed</div>
-                <p class="launcher-sub">Pick any item in the left dock or reopen WhoAmI.</p>
-                <button type="button" class="btn btn-primary" id="win-relaunch-btn">Open WhoAmI</button>
+                    <p class="project-desc">Multiplayer VR disaster simulation game; served as system integrator unifying VR mechanics, simulation systems, and multiplayer networking.</p>
+                </article>
+                <article class="project-card">
+                    <div class="project-head">
+                        <h3 class="project-title">Cinda: Virtual Dress Up</h3>
+                        <span class="project-tag">Unity Mobile &middot; Android</span>
+                    </div>
+                    <p class="project-desc">AI selfie-generated 3D avatar e-commerce dress-up game with AssetBundle streaming and OAuth sign-in.</p>
+                </article>
+                <article class="project-card">
+                    <div class="project-head">
+                        <h3 class="project-title">Pong Evolved &amp; Tap But Colored</h3>
+                        <span class="project-tag">Google Play &middot; AdMob</span>
+                    </div>
+                    <p class="project-desc">Commercial mobile arcade titles published under Herghys Studio featuring responsive touch input, adaptive difficulty, and AdMob integration.</p>
+                </article>
+                <article class="project-card">
+                    <div class="project-head">
+                        <h3 class="project-title">Duckie Bubble</h3>
+                        <span class="project-tag">WebGL &middot; Telegram Mini-App</span>
+                    </div>
+                    <p class="project-desc">Unity WebGL bubble shooter game with custom REST API client and bidirectional JSLib token bridge.</p>
+                </article>
+                <article class="project-card">
+                    <div class="project-head">
+                        <h3 class="project-title">Keystore Helper</h3>
+                        <span class="project-tag">C# &middot; Windows WPF</span>
+                    </div>
+                    <p class="project-desc">Open-source desktop utility automating Java Keytool commands to generate Android keystores and extract SHA-1/SHA-256 fingerprints.</p>
+                </article>
+                <article class="project-card">
+                    <div class="project-head">
+                        <h3 class="project-title">Unity Open-Source Packages</h3>
+                        <span class="project-tag">C# &middot; UPM</span>
+                    </div>
+                    <p class="project-desc">Modular C# extension libraries for scene hierarchy querying, 2D physics helpers, and decoupled audio pooling.</p>
+                </article>
             </div>
-        </div>
-    </div>
+        </details>
 
-    <!-- Shared Lightbox Modal -->
-    <div id="ide-lightbox" class="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="ide-lightbox-title">
-        <div class="lightbox-overlay"></div>
-        <div class="lightbox-container">
-            <button type="button" class="lightbox-close" id="ide-lightbox-close" aria-label="Close gallery">&times;</button>
-            <div class="lightbox-media-wrapper">
-                <img id="ide-lightbox-img" src="" alt="Project screenshot" class="lightbox-img" />
-                <button type="button" class="lightbox-nav lightbox-prev" id="ide-lightbox-prev" aria-label="Previous screenshot">&#10094;</button>
-                <button type="button" class="lightbox-nav lightbox-next" id="ide-lightbox-next" aria-label="Next screenshot">&#10095;</button>
+        <details id="education" class="cv-section" open>
+            <summary class="section-heading">
+                <span class="section-heading-title">Education &amp; Certifications</span>
+            </summary>
+            <div class="edu-grid">
+                <div>
+                    <h3 class="edu-title">Bachelor of Education (B.Ed / S.Pd) in Informatics Engineering Education</h3>
+                    <p class="edu-meta">Yogyakarta State University (UNY) &middot; Yogyakarta, Indonesia</p>
+                    <p class="edu-meta">Graduated 09/2021 &middot; GPA: 3.53 / 4.00</p>
+                </div>
+                <div>
+                    <h3 class="edu-title">Certifications &amp; Languages</h3>
+                    <ul class="cert-list">
+                        <li>C# (Basic) Certificate &mdash; HackerRank (ID: BE0C3E847A8E)</li>
+                        <li>Indonesian: Native proficiency</li>
+                        <li>English: Professional working proficiency (570 TOEFL Equivalent)</li>
+                    </ul>
+                </div>
             </div>
-            <div class="lightbox-caption">
-                <div class="lightbox-title" id="ide-lightbox-title"></div>
-                <div class="lightbox-counter" id="ide-lightbox-counter"></div>
-            </div>
-        </div>
-    </div>
+        </details>
 
+        <footer class="cv-footer">
+            <span>&copy; 2026 Helmi Arghya Santosa</span>
+            <div class="footer-links">
+                <a href="portfolio/">Portfolio</a>
+                <a href="PrivacyPolicyCollection/">Privacy Policies</a>
+                <a href="https://github.com/herghys" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/herghys/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </footer>
+        </div>
+        </div>
+    </main>
+
+    <script>
+        (function () {
+            var btn = document.getElementById('theme-toggle');
+            if (!btn) return;
+            function sync() {
+                var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+                btn.innerHTML = isLight
+                    ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>'
+                    : '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
+                btn.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
+            }
+            sync();
+            btn.addEventListener('click', function () {
+                var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+                if (isLight) {
+                    document.documentElement.removeAttribute('data-theme');
+                    localStorage.setItem('herghys_theme', 'dark');
+                } else {
+                    document.documentElement.setAttribute('data-theme', 'light');
+                    localStorage.setItem('herghys_theme', 'light');
+                }
+                sync();
+            });
+            var navToggle = document.getElementById('nav-toggle');
+            var navLinks = document.getElementById('nav-links');
+            if (navToggle && navLinks) {
+                navToggle.addEventListener('click', function () {
+                    var open = navLinks.classList.toggle('is-open');
+                    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+                });
+            }
+        })();
+    </script>
 </body>
 </html>
