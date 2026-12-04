@@ -847,6 +847,13 @@
         }
     }
 
+    function setMobileMenuOpen(open) {
+        var railsWrap = document.getElementById('dock-rails-wrap');
+        var mobileBtn = document.getElementById('mobile-tree-toggle');
+        if (railsWrap) railsWrap.classList.toggle('is-mobile-open', Boolean(open));
+        if (mobileBtn) mobileBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+
     function activateView(viewId, updateHash) {
         var isProject = viewId.indexOf('project:') === 0;
         var parts = viewId.split(':');
@@ -882,9 +889,7 @@
         }
 
         focusWindow(winKey);
-
-        var railsWrap = document.getElementById('dock-rails-wrap');
-        if (railsWrap) railsWrap.classList.remove('is-mobile-open');
+        setMobileMenuOpen(false);
 
         if (isProject) {
             var pIdx = parseInt(sub, 10);
@@ -925,6 +930,12 @@
 
                 if (group === 'portfolio') {
                     ensurePortfolioLoaded(renderDockState);
+                    if (window.innerWidth <= 960) {
+                        var pRail = document.getElementById('projects-rail');
+                        if (pRail && pRail.scrollIntoView) {
+                            pRail.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                        }
+                    }
                 } else {
                     var defaultView = CONTENT_TAB_GROUPS[group][0].view;
                     var defaultKey = windowKeyForView(defaultView);
@@ -999,8 +1010,9 @@
         var mobileBtn = document.getElementById('mobile-tree-toggle');
         var railsWrap = document.getElementById('dock-rails-wrap');
         if (mobileBtn && railsWrap) {
+            mobileBtn.setAttribute('aria-expanded', 'false');
             mobileBtn.addEventListener('click', function () {
-                railsWrap.classList.toggle('is-mobile-open');
+                setMobileMenuOpen(!railsWrap.classList.contains('is-mobile-open'));
             });
         }
     }

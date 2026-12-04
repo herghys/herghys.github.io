@@ -44,6 +44,9 @@ html {
 
 body {
     margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     background: var(--bg);
     color: var(--text);
     font-family: var(--font-sans);
@@ -143,8 +146,17 @@ a:hover {
 /* Main Container */
 .cv-container {
     width: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
     margin: 0 auto;
-    padding: 2.5rem 2.5rem 4rem;
+    padding: 2.5rem 2.5rem 5rem;
+}
+
+.cv-main {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
 }
 
 /* Split-screen CV layout on desktop */
@@ -152,7 +164,8 @@ a:hover {
     display: grid;
     grid-template-columns: 360px minmax(0, 1fr);
     gap: 3.5rem;
-    align-items: start;
+    align-items: stretch;
+    flex: 1;
 }
 
 .cv-sidebar {
@@ -558,8 +571,14 @@ a:hover {
 
 /* Footer */
 .cv-footer {
-    margin-top: 3rem;
-    padding-top: 1.5rem;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    background: var(--nav-bg);
+    backdrop-filter: blur(8px);
+    padding: 0.75rem 2.5rem;
     border-top: 1px solid var(--border);
     display: flex;
     justify-content: space-between;
