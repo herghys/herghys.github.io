@@ -9,10 +9,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../styles/cv.css" />
-    <div class="img-lightbox" id="img-lightbox" role="dialog" aria-modal="true" aria-label="Full image preview">
-        <button type="button" class="img-lightbox-close" id="img-lightbox-close" aria-label="Close image preview">&times;</button>
-        <img id="img-lightbox-img" src="" alt="" />
-    </div>
 
     <script>
         (function () {
@@ -219,10 +215,16 @@
         .portfolio-search:focus {
             border-color: var(--accent);
         }
+        .project-head {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.25rem;
+        }
         .project-title {
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
+            max-width: 100%;
         }
         .project-tech-list {
             display: flex;
@@ -346,8 +348,239 @@
             font-size: 0.9375rem;
             padding: 2rem 0;
         }
+        .project-card {
+            cursor: pointer;
+            transition: border-color 0.16s ease, transform 0.16s ease, background 0.16s ease;
+            content-visibility: auto;
+            contain-intrinsic-size: auto 340px;
+        }
+        .project-thumb-more {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            padding: 0 0.75rem;
+            min-width: 64px;
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            background: var(--surface);
+            border: 1px dashed var(--border-strong);
+            border-radius: 6px;
+        }
+        .project-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+        .project-card:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
+        .project-card-hint {
+            font-size: 0.78rem;
+            font-weight: 500;
+            color: var(--accent);
+            margin-top: 0.25rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+        /* Project Detail Modal */
+        .project-modal {
+            position: fixed;
+            inset: 0;
+            z-index: 90;
+            background: rgba(0, 0, 0, 0.78);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem;
+            contain: layout paint;
+        }
+        .project-modal.is-open {
+            display: flex;
+        }
+        .project-modal-dialog {
+            width: 100%;
+            max-width: 780px;
+            max-height: 88vh;
+            background: var(--bg);
+            border: 1px solid var(--border-strong);
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+            contain: layout paint;
+        }
+        .project-modal-header {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 1.25rem 1.5rem 1rem;
+            border-bottom: 1px solid var(--border);
+            background: var(--surface);
+        }
+        .project-modal-title-wrap {
+            min-width: 0;
+        }
+        .project-modal-title {
+            margin: 0;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--text);
+            line-height: 1.3;
+        }
+        .project-modal-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            margin-top: 0.5rem;
+        }
+        .project-modal-badge {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            color: var(--accent);
+            background: var(--accent-soft);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 0.15rem 0.45rem;
+        }
+        .project-modal-date {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+        .project-modal-close {
+            flex-shrink: 0;
+            font-size: 1.4rem;
+            line-height: 1;
+            color: var(--text-secondary);
+            background: var(--bg);
+            border: 1px solid var(--border-strong);
+            border-radius: 6px;
+            padding: 0.25rem 0.6rem;
+            cursor: pointer;
+            transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+        }
+        .project-modal-close:hover {
+            color: var(--text);
+            border-color: var(--accent);
+            background: var(--surface-hover);
+        }
+        .project-modal-body {
+            padding: 1.35rem 1.5rem 1.5rem;
+            overflow-y: auto;
+            overscroll-behavior: contain;
+            -webkit-overflow-scrolling: touch;
+            will-change: scroll-position;
+            transform: translateZ(0);
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+        .project-modal-section h3 {
+            margin: 0 0 0.5rem;
+            font-size: 0.8125rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+        }
+        .project-modal-desc {
+            margin: 0;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+        .project-modal-tasks {
+            margin: 0;
+            padding-left: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+            color: var(--text-secondary);
+            font-size: 0.92rem;
+            line-height: 1.6;
+        }
+        .project-modal-techs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+        }
+        .project-modal-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.65rem;
+        }
+        .project-modal-gallery .project-thumb {
+            cursor: zoom-in;
+        }
+        .project-modal-links {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .project-modal-link-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.84375rem;
+            font-weight: 500;
+            color: #ffffff;
+            background: var(--accent);
+            border-radius: 6px;
+            padding: 0.45rem 0.9rem;
+            text-decoration: none;
+            transition: background 0.15s ease;
+        }
+        .project-modal-link-btn:hover {
+            background: var(--accent-hover);
+            text-decoration: none;
+        }
+        .project-modal-link-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.84375rem;
+            font-weight: 500;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border-strong);
+            border-radius: 6px;
+            padding: 0.45rem 0.9rem;
+            text-decoration: none;
+            transition: background 0.15s ease, border-color 0.15s ease;
+        }
+        .project-modal-link-secondary:hover {
+            background: var(--surface-hover);
+            border-color: var(--accent);
+            text-decoration: none;
+        }
+        .project-modal-private {
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 0.4rem 0.75rem;
+        }
+        @media (max-width: 640px) {
+            .project-modal {
+                padding: 0.75rem;
+            }
+            .project-modal-header,
+            .project-modal-body {
+                padding: 1rem;
+            }
+        }
     </style>
-    <script src="scripts/portfolio-page.js?v=11" defer></script>
+    <script src="scripts/portfolio-page.js?v=15" defer></script>
 </head>
 <body>
 
@@ -421,6 +654,19 @@
             </div>
         </footer>
     </main>
+
+    <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+        <div class="project-modal-dialog">
+            <div class="project-modal-header">
+                <div class="project-modal-title-wrap">
+                    <h2 class="project-modal-title" id="project-modal-title"></h2>
+                    <div class="project-modal-meta" id="project-modal-meta"></div>
+                </div>
+                <button type="button" class="project-modal-close" id="project-modal-close" aria-label="Close project details">&times;</button>
+            </div>
+            <div class="project-modal-body" id="project-modal-body"></div>
+        </div>
+    </div>
 
     <div class="img-lightbox" id="img-lightbox" role="dialog" aria-modal="true" aria-label="Full image preview">
         <button type="button" class="img-lightbox-close" id="img-lightbox-close" aria-label="Close image preview">&times;</button>
