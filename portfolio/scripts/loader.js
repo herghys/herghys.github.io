@@ -15,6 +15,7 @@
         'fortunehunter': 'jpg',
         'logibot': 'png',
         'periodictable': 'png',
+        'zoolo': 'webp',
         'simurda': 'jpg'
     };
 

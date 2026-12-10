@@ -34,11 +34,11 @@
             "orientation": "landscape",
             "path": "zoolo",
             "images": [
-                1,
-                2,
-                3,
-                4,
-                5
+                "1.webp",
+                "2.webp",
+                "3.webp",
+                "4.webp",
+                "5.webp"
             ]
         },
         "isGame": true,
