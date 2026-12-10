@@ -12,6 +12,8 @@ Day to day, working as a Unity developer, mostly in C# and .NET: building game s
 
 Graduated from Yogyakarta State University with a degree in Education. Always learning and keeping up with what’s new in gaming and game technology.
 
+Experienced in educational games with interactive quizzes, storytelling and leaderboards connected to REST APIs, AR learning applications, and setting up a Moodle learning site.
+
 ---
 
 ### CORE COMPETENCIES & TECHNICAL SKILLS
@@ -23,6 +25,7 @@ Graduated from Yogyakarta State University with a degree in Education. Always le
 - **Networking & Backend APIs:** RESTful APIs, UnityWebRequest, JSON Serialization, Mirror Networking, Netcode for GameObjects, Telegram API
 - **SDKs & Third-Party Services:** Firebase SDK (Authentication, Analytics, Cloud Messaging), Google Sign-In, Apple Sign-In, Facebook SDK, Google AdMob, Unity IAP, Google In-App Update
 - **Development Tools & Platforms:** Git, GitHub, Visual Studio, VS Code, Postman, Android Studio, Unity Profiler, Figma
+- **EdTech & LMS:** Moodle LMS integration, educational games, quizzes and gamification
 
 ---
 
@@ -33,7 +36,7 @@ Graduated from Yogyakarta State University with a degree in Education. Always le
 *01/2025 – Present*
 - Engineer high-fidelity 3D and VR simulation applications in Unity3D, developing modular physics-driven simulation systems and real-time trajectory calculation mechanics.
 - Develop immersive VR training and interactive simulations with dedicated hardware support for HTC Vive Pro 2 and Meta Quest headsets.
-- Implement procedural generation systems and dynamic event sequencing for interactive VR disaster simulation scenarios.
+- Implement procedural generation systems and dynamic event sequencing for interactive VR disaster simulation scenarios, serving as system integrator on the confidential multiplayer VR simulation game *VR Simulasi Bencana*.
 - Architect a robust local save and load data persistence system for standalone offline sessions alongside real-time networked multiplayer simulation systems.
 - Build custom modular UI systems (including custom dropdown extensions) and implement multi-language internationalization using the Unity Localization package.
 
@@ -50,7 +53,7 @@ Graduated from Yogyakarta State University with a degree in Education. Always le
 **Game & Software Developer (Self-Employed)**  
 *Herghys Studio* | Tangerang, Indonesia  
 *06/2021 – Present*
-- Designed and programmed commercial mobile games on Google Play, including *Pong Evolved* and *Tap!*.
+- Designed and programmed mobile games on Google Play, including *Pong Evolved*, *Tap!*, and *Tap But Colored*.
 - Implemented responsive mobile touch mechanics, adaptive difficulty algorithms, and Google AdMob advertising monetization.
 - Developed Augmented Reality (AR) mobile applications utilizing Vuforia SDK with planar image tracking and interactive 3D media rendering.
 - Built open-source desktop software utilities in WPF and Windows Forms, including *Keystore Helper* (Android keystore generator & SHA-1/SHA-256 extractor).
@@ -86,6 +89,8 @@ Graduated from Yogyakarta State University with a degree in Education. Always le
 ### FEATURED PROJECTS & PROTOTYPES
 
 #### Commercial Releases & Web Applications
+- **VR Simulasi Bencana** (Confidential VR Multiplayer Simulation Game, PT. Falah Inovasi Teknologi) – Multiplayer VR disaster simulation game; served as system integrator unifying VR mechanics, simulation systems, and multiplayer networking.
+- **Tap But Colored** (Personal Mobile Game, Google Play) – Color-based reflex and tapping arcade mobile game published under Herghys Studio.
 - **Pong Evolved** (Commercial Mobile Game, Google Play) – Infinite-level action arcade mobile game with dynamic physics, particle effects, and AdMob banner/interstitial ads.
 - **Tap!** (Commercial Mobile Game, Google Play) – Fast-paced reflex tapping game with responsive touchscreen input, high-score tracking, and AdMob integration.
 - **Cinda: Virtual Dress Up** (Commercial Mobile Game, Google Play) – AI selfie-generated 3D avatar e-commerce dress-up game with AssetBundle streaming and OAuth sign-in.
@@ -109,7 +114,7 @@ Graduated from Yogyakarta State University with a degree in Education. Always le
 - **Fortune Hunter** (Client PC Educational Adventure) – Client biology educational game developed in Unity with Universal Render Pipeline (URP), Cinemachine, and Playable Director timelines.
 - **Petualangan Qori** (Client Educational WebGL) – Client Islamic educational game featuring adventure storytelling, trivia quizzes, and memory minigames.
 - **Eksponen Edugame** (Client Educational WebGL) – Client interactive mathematics educational game focusing on exponential arithmetic.
-- **Periodic Table / Atomic** (Interactive Educational UI) – Mobile chemistry application built with Unity UI (uGUI) for exploring and testing knowledge on periodic table elements.
+- **Periodic Table / Atomic** (Interactive Educational WebGL, herghys-atomic.vercel.app) – Chemistry application built with Unity UI (uGUI) and deployed to WebGL for exploring and testing knowledge on periodic table elements.
 
 #### Developer Utilities & Desktop Applications
 - **Keystore Helper** (Windows WPF, GitHub) – Open-source desktop utility automating Java Keytool commands to generate Android keystores and extract SHA-1 and SHA-256 certificate fingerprints.
