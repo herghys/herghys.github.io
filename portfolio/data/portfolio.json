@@ -1,5 +1,104 @@
 [
     {
+        "title": "Zoolo",
+        "icon": "",
+        "description": "Family-friendly Unity WebGL Progressive Web App (PWA) game developed under Herghys Studio, featuring responsive cross-device touch and desktop controls and Google AdSense H5 Games Ads integration. Also prepared for Android release (com.HerghysStudio.Zoolo).",
+        "projectTime": {
+            "startDate": "2026",
+            "endDate": "2026",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Developed and deployed a Unity WebGL game packaged as an installable Progressive Web App (PWA) on Vercel",
+            "Integrated Google AdSense H5 Games Ads (child-directed compliant) and responsive mobile/desktop canvas scaling",
+            "Configured Android package build (com.HerghysStudio.Zoolo) under Herghys Studio"
+        ],
+        "technologies": [
+            "Unity3D",
+            "C#",
+            "WebGL",
+            "PWA",
+            "Google AdSense H5 Games Ads",
+            "Vercel"
+        ],
+        "repo": {
+            "link": "",
+            "isPrivate": true
+        },
+        "store": {
+            "link": "https://zoolo-herghys.vercel.app/",
+            "isAvailable": true,
+            "buttonText": "Play Web App"
+        },
+        "screenshot": {
+            "orientation": "landscape",
+            "path": "zoolo",
+            "images": [
+                1,
+                2,
+                3,
+                4,
+                5
+            ]
+        },
+        "isGame": true,
+        "isMultiplayerGame": false,
+        "isApplication": false,
+        "isPersonalProject": true,
+        "isWorkProject": false,
+        "isClientProject": false,
+        "isFreelanceProject": false,
+        "isOpenSource": false
+    },
+    {
+        "title": "Periodic Table (Atomic)",
+        "icon": "",
+        "description": "Interactive UI-based chemistry application and learning game built in Unity (uGUI) and deployed to WebGL to visualize, explore, and test knowledge on chemical elements of the Periodic Table.",
+        "projectTime": {
+            "startDate": "June 2021",
+            "endDate": "June 2021",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Engineered responsive 2D chemistry UI layout and element categorization using Unity UI (uGUI)",
+            "Implemented interactive element inspection modals displaying atomic numbers, electron configuration, and chemical properties",
+            "Built quiz evaluation engine, scoring system, and local player progress persistence"
+        ],
+        "technologies": [
+            "Unity3D",
+            "C#",
+            "Unity UI (uGUI)",
+            "WebGL",
+            "Git"
+        ],
+        "repo": {
+            "link": "https://github.com/herghys/Periodic-Table",
+            "isPrivate": false
+        },
+        "store": {
+            "link": "https://herghys-atomic.vercel.app/",
+            "isAvailable": true,
+            "buttonText": "Live Web App"
+        },
+        "screenshot": {
+            "orientation": "landscape",
+            "path": "periodictable",
+            "images": [
+                1,
+                2,
+                3
+            ]
+        },
+        "isGame": true,
+        "isMultiplayerGame": false,
+        "isApplication": true,
+        "isPersonalProject": true,
+        "isWorkProject": false,
+        "isClientProject": false,
+        "isFreelanceProject": false,
+        "isOpenSource": false
+    },
+    {
         "title": "VR Simulasi Bencana",
         "icon": "",
         "description": "Confidential multiplayer VR disaster simulation game developed at PT. Falah Inovasi Teknologi. Served as system integrator unifying VR interaction mechanics, multiplayer networking, and simulation modules into a cohesive training experience.",
@@ -1247,54 +1346,6 @@
         "isOpenSource": false
     },
     {
-        "title": "Periodic Table (Atomic)",
-        "icon": "",
-        "description": "Interactive UI-based chemistry application and learning game built in Unity (uGUI) and deployed to WebGL to visualize, explore, and test knowledge on chemical elements of the Periodic Table.",
-        "projectTime": {
-            "startDate": "June 2021",
-            "endDate": "June 2021",
-            "currentlyWorking": false
-        },
-        "tasks": [
-            "Engineered responsive 2D chemistry UI layout and element categorization using Unity UI (uGUI)",
-            "Implemented interactive element inspection modals displaying atomic numbers, electron configuration, and chemical properties",
-            "Built quiz evaluation engine, scoring system, and local player progress persistence"
-        ],
-        "technologies": [
-            "Unity3D",
-            "C#",
-            "Unity UI (uGUI)",
-            "WebGL",
-            "Git"
-        ],
-        "repo": {
-            "link": "https://github.com/herghys/Periodic-Table",
-            "isPrivate": false
-        },
-        "store": {
-            "link": "https://herghys-atomic.vercel.app/",
-            "isAvailable": true,
-            "buttonText": "Live Web App"
-        },
-        "screenshot": {
-            "orientation": "landscape",
-            "path": "periodictable",
-            "images": [
-                1,
-                2,
-                3
-            ]
-        },
-        "isGame": true,
-        "isMultiplayerGame": false,
-        "isApplication": true,
-        "isPersonalProject": true,
-        "isWorkProject": false,
-        "isClientProject": false,
-        "isFreelanceProject": false,
-        "isOpenSource": false
-    },
-    {
         "title": "Unity 2D Extension",
         "icon": "",
         "description": "Open-source collection of reusable 2D utility scripts and helper extensions for Unity3D game developers.",
@@ -1575,6 +1626,45 @@
         "isPersonalProject": false,
         "isWorkProject": false,
         "isClientProject": true,
+        "isFreelanceProject": true,
+        "isOpenSource": false
+    },
+    {
+        "title": "Moodle LMS Learning Site",
+        "icon": "",
+        "description": "Online Learning Management System (LMS) built with Moodle under Herghys Studio in collaboration with iLynx. Configured and deployed the Moodle platform for course delivery and online learning management (site archived/offline).",
+        "projectTime": {
+            "startDate": "2019",
+            "endDate": "2019",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Set up and configured a Moodle LMS web platform under Herghys Studio in collaboration with iLynx",
+            "Managed LMS installation, site configuration, and course structure setup for online learning"
+        ],
+        "technologies": [
+            "Moodle LMS",
+            "EdTech",
+            "Web Administration"
+        ],
+        "repo": {
+            "link": "",
+            "isPrivate": true
+        },
+        "store": {
+            "link": "",
+            "isAvailable": false
+        },
+        "screenshot": {
+            "orientation": "landscape",
+            "path": "",
+            "images": []
+        },
+        "isGame": false,
+        "isApplication": true,
+        "isPersonalProject": false,
+        "isWorkProject": false,
+        "isClientProject": false,
         "isFreelanceProject": true,
         "isOpenSource": false
     }

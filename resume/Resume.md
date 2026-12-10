@@ -89,6 +89,7 @@ Experienced in educational games with interactive quizzes, storytelling and lead
 ### FEATURED PROJECTS & PROTOTYPES
 
 #### Commercial Releases & Web Applications
+- **Zoolo** (Personal WebGL PWA Game, zoolo-herghys.vercel.app) – Family-friendly Unity WebGL Progressive Web App game under Herghys Studio with responsive cross-device controls and Google AdSense H5 Games Ads integration.
 - **VR Simulasi Bencana** (Confidential VR Multiplayer Simulation Game, PT. Falah Inovasi Teknologi) – Multiplayer VR disaster simulation game; served as system integrator unifying VR mechanics, simulation systems, and multiplayer networking.
 - **Tap But Colored** (Personal Mobile Game, Google Play) – Color-based reflex and tapping arcade mobile game published under Herghys Studio.
 - **Pong Evolved** (Commercial Mobile Game, Google Play) – Infinite-level action arcade mobile game with dynamic physics, particle effects, and AdMob banner/interstitial ads.
@@ -97,6 +98,7 @@ Experienced in educational games with interactive quizzes, storytelling and lead
 - **Duckie Bubble** (Telegram Bot Mini-App, WebGL) – Unity WebGL bubble shooter game with custom REST API client and bidirectional JSLib token bridge.
 - **Ducky Pop** (Mobile Game, Google Play) – Fluid-physics match-3 puzzle game featuring Unity IAP, Firebase login, and live global leaderboards.
 - **Linjun Nail Art** (Live Website, linjunnailart.com) – E-commerce showcase catalog and digital lookbook for handmade press-on nail studio with WhatsApp direct order workflows.
+- **Moodle LMS Learning Site** (Web Application, Herghys Studio × iLynx, 2019 – Archived) – Set up and configured a Moodle Learning Management System (LMS) site for online course delivery in collaboration with iLynx.
 - **Fomuo Mobile Titles (Candies Land, Baker Pro, Blush Tales, Blush Crush)** – Commercial casual mobile puzzle and cooking games integrating Google/Apple Sign-In, Firebase, and leaderboards.
 
 #### Game & Simulation Prototypes
