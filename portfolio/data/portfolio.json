@@ -1,5 +1,58 @@
 [
     {
+        "title": "Make24 Multiplayer",
+        "icon": "",
+        "description": "Unity WebGL real-time multiplayer math puzzle game based on the classic Make 24 card game, powered by a custom WebSocket (WSS) server where players race to combine four numbers using arithmetic operations to reach 24.",
+        "projectTime": {
+            "startDate": "December 2026",
+            "endDate": "December 2026",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Built real-time multiplayer Make 24 math puzzle gameplay in Unity WebGL using custom WebSocket (WSS) networking",
+            "Implemented client-server state synchronization, expression validation, puzzle generation, and competitive scoring in C#",
+            "Deployed and hosted live Unity WebGL build on Vercel"
+        ],
+        "technologies": [
+            "Unity3D",
+            "C#",
+            "WebGL",
+            "WebSocket (WSS)",
+            "Multiplayer",
+            "Vercel",
+            "Git"
+        ],
+        "repo": {
+            "link": "",
+            "isPrivate": true
+        },
+        "store": {
+            "link": "https://make24-gggimang.vercel.app/",
+            "isAvailable": true,
+            "buttonText": "Play Live"
+        },
+        "screenshot": {
+            "orientation": "landscape",
+            "path": "make24",
+            "images": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ]
+        },
+        "isGame": true,
+        "isMultiplayerGame": true,
+        "isApplication": false,
+        "isPersonalProject": true,
+        "isWorkProject": false,
+        "isClientProject": false,
+        "isFreelanceProject": false,
+        "isOpenSource": false
+    },
+    {
         "title": "Zoolo",
         "icon": "",
         "description": "Family-friendly Unity WebGL Progressive Web App (PWA) game developed under Herghys Studio, featuring responsive cross-device touch and desktop controls and Google AdSense H5 Games Ads integration. Also prepared for Android release (com.HerghysStudio.Zoolo).",

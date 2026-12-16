@@ -11,10 +11,14 @@ Day to day, working as a Unity developer, mostly in C# and .NET: building game s
 
 Graduated from Yogyakarta State University with a degree in Education. Always learning and keeping up with what’s new in gaming and game technology.
 
+Experienced in educational games with interactive quizzes, storytelling and leaderboards connected to REST APIs, AR learning applications, and setting up a Moodle learning site.
+
 ---
 
 ### 🚀 Highlighted Projects
 
+- **[Zoolo](https://zoolo-herghys.vercel.app/)** (WebGL PWA) – Family-friendly Unity WebGL Progressive Web App game under Herghys Studio with responsive cross-device controls and Google AdSense H5 Games Ads integration.
+- **[Tap But Colored](https://play.google.com/store/apps/details?id=com.HerghysStudio.TapColored)** (Google Play) – Color-based reflex and tapping mobile arcade game.
 - **[Pong Evolved](https://play.google.com/store/apps/details?id=com.HerghysStudio.PongEvolved)** (Google Play) – Action arcade mobile game with infinite progressive levels, vibrant dynamic 2D visual effects, and Google AdMob integration.
 - **[Tap!](https://play.google.com/store/apps/details?id=com.HerghysStudio.Game.Tap)** (Google Play / [GitHub](https://github.com/herghys/Tap)) – Fast-paced reflex and tapping mobile arcade game.
 - **[Linjun Nail Art](https://linjunnailart.com/)** – Curated online showcase, product catalog, and digital lookbook for handmade press-on nail studio.
@@ -43,6 +47,7 @@ Graduated from Yogyakarta State University with a degree in Education. Always le
 - **VR Headsets & Hardware:** HTC Vive Pro 2, Meta Quest (Quest 2 / 3 / Pro), SteamVR Tracking
 - **SDKs & APIs:** Firebase SDK (Auth, Analytics, FCM), Google & Apple Sign-In, Google AdMob, Google IAP, SteamVR, Mirror Networking, Telegram API
 - **Tools:** Git, Postman, Visual Studio, VS Code, Android Studio, Arduino IDE
+- **EdTech & LMS:** Moodle LMS integration, educational games, quizzes and gamification
 
 ---
 

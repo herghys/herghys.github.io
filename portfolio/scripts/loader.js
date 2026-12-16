@@ -14,6 +14,7 @@
         'eksponengame': 'png',
         'fortunehunter': 'jpg',
         'logibot': 'png',
+        'make24': 'png',
         'periodictable': 'png',
         'zoolo': 'webp',
         'simurda': 'jpg'

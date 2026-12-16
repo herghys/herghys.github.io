@@ -170,7 +170,7 @@ Each entry in `portfolio.json` is a JSON object with the following schema:
 | 22 | **Wayangku AR** | Commercial | Unity3D, Vuforia SDK, C# | Cultural Heritage AR |
 | 23 | **AR Batuan** | Commercial | Unity3D, Vuforia SDK, C# | Geological Science AR |
 | 24 | **Logibot** | Personal | Unity3D, ShaderGraph, Cinemachine | [GitHub](https://github.com/herghys/LogiBot) |
-| 25 | **Periodic Table (Atomic)** | Personal | Unity3D, C#, Educational | [GitHub](https://github.com/herghys/AR-Periodic-Table) |
+| 25 | **Periodic Table (Atomic)** | Personal | Unity3D, C#, Unity UI (uGUI), WebGL | [Live Web App](https://herghys-atomic.vercel.app/) / [GitHub](https://github.com/herghys/Periodic-Table) |
 | 26 | **Unity 2D Extension** | Personal | Unity3D, C#, Utility Library | [GitHub](https://github.com/herghys/Unity-2D-Extension) |
 | 27 | **Unity Linq Extension** | Personal | Unity3D, C#, LINQ Extension | [GitHub](https://github.com/herghys/Unity-Linq-Extension) |
 | 28 | **Unity Simple Audio Manager** | Personal | Unity3D, C#, Audio Engine | [GitHub](https://github.com/herghys/Unity-Simple-Audio-Manager) |

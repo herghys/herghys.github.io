@@ -8,7 +8,7 @@ LinkedIn: https://linkedin.com/in/herghys | GitHub: https://github.com/herghys |
 
 ## Technical Competencies & Profile Summary
 
-Senior Game Developer and Software Engineer with 7+ years of hands-on experience architecting high-performance 2D/3D games, cross-platform interactive simulations, augmented reality applications, and developer tooling. Proven track record delivering 32 complete software projects spanning commercial productions, serious medical/educational simulations, published mobile titles, and open-source engine extensions. Specialized in Unity3D, C#, memory optimization, physics engines, Universal Render Pipeline (URP), and backend/SDK integrations.
+Senior Game Developer and Software Engineer with 7+ years of hands-on experience architecting high-performance 2D/3D games, cross-platform interactive simulations, augmented reality applications, and developer tooling. Proven track record delivering 34 complete software projects spanning commercial productions, serious medical/educational simulations, published mobile titles, and open-source engine extensions. Specialized in Unity3D, C#, memory optimization, physics engines, Universal Render Pipeline (URP), and backend/SDK integrations.
 
 - **Game Engines & Platforms**: Unity3D (2018–2022 / Unity 6), Unreal Engine, WebGL, Android, iOS, Windows Desktop, Telegram Mini Apps
 - **Programming Languages**: C# (.NET Core / Framework), C++, Python, PHP (Laravel), JavaScript (ES6+), HLSL, SQL, HTML5, CSS3
@@ -20,8 +20,21 @@ Senior Game Developer and Software Engineer with 7+ years of hands-on experience
 
 ## 1. Commercial Games & Interactive Web Applications
 
+### VR Simulasi Bencana
+**Classification**: Commercial VR Multiplayer Simulation Game (Confidential – PT. Falah Inovasi Teknologi) | **Timeline**: March 2025 – December 2025
+- **Technologies**: Unity3D, C#, VR, Multiplayer Networking, Simulation, Git
+
+Confidential multiplayer VR disaster simulation game developed at PT. Falah Inovasi Teknologi. Served as system integrator unifying VR interaction mechanics, multiplayer networking, and simulation modules into a cohesive training experience.
+
+**Key Engineering Contributions:**
+- Served as system integrator combining VR gameplay, simulation mechanics, and multiplayer networking modules
+- Integrated interactive disaster simulation scenarios for multi-user VR environments
+- Coordinated cross-system compatibility, stability, and performance optimization in Unity3D
+
+---
+
 ### Linjun Nail Art
-**Classification**: Commercial / Client Web Showcase | **Timeline**: 2024 – Present
+**Classification**: Commercial / Client Web Showcase | **Timeline**: June 2026 – August 2026
 - **Technologies**: PHP, Laravel, JavaScript, HTML5, CSS3, Responsive Web Design
 **Visit Website**: https://linjunnailart.com/
 
@@ -258,6 +271,20 @@ Islamic educational WebGL game featuring adventure storytelling, trivia quizzes,
 
 ---
 
+### Periodic Table (Atomic)
+**Classification**: Open Source Educational Chemistry UI & WebGL Application | **Timeline**: June 2021 – June 2021
+- **Technologies**: Unity3D, C#, Unity UI (uGUI), WebGL, Git
+**Repository**: https://github.com/herghys/Periodic-Table | **Live Web App**: https://herghys-atomic.vercel.app/
+
+Interactive UI-based chemistry application and learning game built in Unity (uGUI) and deployed to WebGL to visualize, explore, and test knowledge on chemical elements of the Periodic Table.
+
+**Key Engineering Contributions:**
+- Engineered responsive 2D chemistry UI layout and element categorization using Unity UI (uGUI)
+- Implemented interactive element inspection modals displaying atomic numbers, electron configuration, and chemical properties
+- Built quiz evaluation engine, scoring system, and local player progress persistence
+
+---
+
 ### Temperature Monitoring Module
 **Classification**: Commercial IoT / Hardware Telemetry Dashboard | **Timeline**: July 2018 – August 2018
 - **Technologies**: Arduino, C#, Windows Forms, MySQL, Visual Studio
@@ -312,20 +339,35 @@ Mobile Augmented Reality educational game teaching rock types and geology using 
 
 ---
 
-### Periodic Table (Atomic)
-**Classification**: Open Source Educational Chemistry AR Application | **Timeline**: June 2021 – June 2021
-- **Technologies**: Unity3D, C#, Git
-**Repository**: https://github.com/herghys/Periodic-Table
+## 4. Published Mobile & Arcade Games
 
-Interactive educational 2D chemistry game for mobile to learn and master chemical elements of the Periodic Table.
+### Make24 Multiplayer
+**Classification**: Personal Multiplayer Unity WebGL Game (Vercel) | **Timeline**: December 2026
+- **Technologies**: Unity3D, C#, WebGL, WebSocket (WSS), Multiplayer, Vercel, Git
+**Play Live**: https://make24-gggimang.vercel.app/
+
+Unity WebGL real-time multiplayer math puzzle game based on the classic Make 24 card game, powered by a custom WebSocket (WSS) server where players race to combine four numbers using arithmetic operations to reach 24.
 
 **Key Engineering Contributions:**
-- Implemented interactive responsive 2D GUI and element categorization
-- Built score evaluation and data persistence logic
+- Built real-time multiplayer Make 24 math puzzle gameplay in Unity WebGL using custom WebSocket (WSS) networking
+- Implemented client-server state synchronization, expression validation, puzzle generation, and competitive scoring in C#
+- Deployed and hosted live Unity WebGL build on Vercel
 
 ---
 
-## 4. Published Mobile & Arcade Games
+### Tap But Colored
+**Classification**: Personal Arcade Mobile Game (Google Play) | **Timeline**: 2026
+- **Technologies**: Unity3D, C#, Android, Git
+**Live**: https://play.google.com/store/apps/details?id=com.HerghysStudio.TapColored
+
+Color-based reflex and tapping arcade mobile game published under Herghys Studio on Google Play.
+
+**Key Engineering Contributions:**
+- Designed and programmed color-matching reflex tap mechanics and scoring progression
+- Built responsive portrait UI and smooth touch feedback for Android devices
+- Packaged and published the game on Google Play Store under Herghys Studio
+
+---
 
 ### Pong Evolved
 **Classification**: Personal / Published Arcade Mobile Game (Google Play) | **Timeline**: September 2021 – October 2021
