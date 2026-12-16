@@ -17,6 +17,7 @@
     var activeFilter = 'all';
     var searchQuery = '';
     var currentPage = 1;
+    var selectedIdx = null;
 
     function escapeHtml(str) {
         return String(str || '')
@@ -154,7 +155,8 @@
         if (currentPage < 1) currentPage = 1;
 
         var startIdx = (currentPage - 1) * pageSize;
-        var pageItems = filtered.slice(startIdx, startIdx + pageSize);
+        var isSingleSelected = selectedIdx !== null && selectedIdx >= 0 && selectedIdx < filtered.length;
+        var pageItems = isSingleSelected ? [filtered[selectedIdx]] : filtered.slice(startIdx, startIdx + pageSize);
 
         if (tocList) {
             var groups = [
@@ -177,8 +179,8 @@
 
             tocList.innerHTML = groups.filter(function (g) { return g.items.length > 0; }).map(function (g, gIdx) {
                 var lis = g.items.map(function (entry) {
-                    var onCurrentPage = entry.idx >= startIdx && entry.idx < startIdx + pageSize;
-                    return '<li><button type="button" class="portfolio-toc-btn' + (onCurrentPage ? ' is-current' : '') + '" data-idx="' + entry.idx + '">' + escapeHtml(entry.p.title) + '</button></li>';
+                    var isSelected = entry.idx === selectedIdx;
+                    return '<li><button type="button" class="portfolio-toc-btn' + (isSelected ? ' is-current' : '') + '" data-idx="' + entry.idx + '">' + escapeHtml(entry.p.title) + '</button></li>';
                 }).join('');
                 return '<details class="portfolio-toc-group"' + (gIdx === 0 ? ' open' : '') + '><summary>' + escapeHtml(g.label + ' (' + g.items.length + ')') + '</summary><ul class="portfolio-toc-list">' + lis + '</ul></details>';
             }).join('');
@@ -186,19 +188,22 @@
             tocList.querySelectorAll('.portfolio-toc-btn').forEach(function (btn) {
                 btn.addEventListener('click', function () {
                     var idx = parseInt(btn.getAttribute('data-idx'), 10);
-                    currentPage = Math.floor(idx / pageSize) + 1;
+                    selectedIdx = selectedIdx === idx ? null : idx;
+                    if (selectedIdx === null) {
+                        currentPage = Math.floor(idx / pageSize) + 1;
+                    }
                     render();
-                    var card = document.getElementById('project-' + idx);
-                    if (card) card.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 });
             });
         }
 
         if (paginationInfo) {
-            paginationInfo.textContent = 'Showing ' + (startIdx + 1) + '–' + (startIdx + pageItems.length) + ' of ' + filtered.length + ' (Page ' + currentPage + ' of ' + totalPages + ')';
+            paginationInfo.textContent = isSingleSelected
+                ? 'Showing 1 selected project (click again to show all)'
+                : 'Showing ' + (startIdx + 1) + '–' + (startIdx + pageItems.length) + ' of ' + filtered.length + ' (Page ' + currentPage + ' of ' + totalPages + ')';
         }
-        if (prevBtn) prevBtn.disabled = currentPage <= 1;
-        if (nextBtn) nextBtn.disabled = currentPage >= totalPages;
+        if (prevBtn) prevBtn.disabled = isSingleSelected || currentPage <= 1;
+        if (nextBtn) nextBtn.disabled = isSingleSelected || currentPage >= totalPages;
 
         grid.innerHTML = pageItems.map(function (p, localIdx) {
             var globalIdx = startIdx + localIdx;
@@ -242,6 +247,7 @@
             filterButtons.forEach(function (b) { b.classList.remove('is-active'); });
             btn.classList.add('is-active');
             activeFilter = btn.getAttribute('data-filter') || 'all';
+            selectedIdx = null;
             currentPage = 1;
             render();
         });
@@ -255,6 +261,7 @@
             searchTimer = setTimeout(function () {
                 if (val === searchQuery) return;
                 searchQuery = val;
+                selectedIdx = null;
                 currentPage = 1;
                 render();
             }, 150);
