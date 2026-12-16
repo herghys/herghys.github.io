@@ -22,7 +22,7 @@ Experienced in educational games with interactive quizzes, storytelling and lead
 - **Game Engines & Frameworks:** Unity3D (2018 - Unity 6), Unity Localization, SteamVR, Vuforia AR SDK, Ready Player Me SDK, .NET Core, .NET Framework, Windows Forms, WPF
 - **VR & Hardware Platforms:** HTC Vive Pro 2, Meta Quest (Quest 2 / 3 / Pro), SteamVR SDK
 - **Architecture & Gameplay:** Object-Oriented Design (OOD), State Machines, Object Pooling, Event-Driven Architecture, C# Multithreading, Shader Graph, Cinemachine, URP, Vehicle Physics, Flight Kinematics
-- **Networking & Backend APIs:** RESTful APIs, UnityWebRequest, JSON Serialization, Mirror Networking, Netcode for GameObjects, Telegram API
+- **Networking & Backend APIs:** WebSocket (WSS), RESTful APIs, UnityWebRequest, JSON Serialization, Mirror Networking, Netcode for GameObjects, Telegram API
 - **SDKs & Third-Party Services:** Firebase SDK (Authentication, Analytics, Cloud Messaging), Google Sign-In, Apple Sign-In, Facebook SDK, Google AdMob, Unity IAP, Google In-App Update
 - **Development Tools & Platforms:** Git, GitHub, Visual Studio, VS Code, Postman, Android Studio, Unity Profiler, Figma
 - **EdTech & LMS:** Moodle LMS integration, educational games, quizzes and gamification
@@ -89,6 +89,7 @@ Experienced in educational games with interactive quizzes, storytelling and lead
 ### FEATURED PROJECTS & PROTOTYPES
 
 #### Commercial Releases & Web Applications
+- **Make24 Multiplayer** (Personal Multiplayer Unity WebGL Game, make24-gggimang.vercel.app) – Real-time multiplayer math puzzle game built in Unity WebGL and C#, powered by custom WebSocket (`wss://`) client-server networking.
 - **Zoolo** (Personal WebGL PWA Game, zoolo-herghys.vercel.app) – Family-friendly Unity WebGL Progressive Web App game under Herghys Studio with responsive cross-device controls and Google AdSense H5 Games Ads integration.
 - **VR Simulasi Bencana** (Confidential VR Multiplayer Simulation Game, PT. Falah Inovasi Teknologi) – Multiplayer VR disaster simulation game; served as system integrator unifying VR mechanics, simulation systems, and multiplayer networking.
 - **Tap But Colored** (Personal Mobile Game, Google Play) – Color-based reflex and tapping arcade mobile game published under Herghys Studio.

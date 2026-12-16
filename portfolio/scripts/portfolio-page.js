@@ -28,6 +28,9 @@
 
     function matchesFilter(project, filter) {
         if (filter === 'all') return true;
+        if (filter === 'playable') {
+            return Boolean(project.isGame && project.store && project.store.isAvailable && project.store.link);
+        }
         if (filter === 'game') return Boolean(project.isGame);
         if (filter === 'app') return Boolean(project.isApplication);
         if (filter === 'opensource') return Boolean(project.isOpenSource);
@@ -155,6 +158,7 @@
 
         if (tocList) {
             var groups = [
+                { key: 'playable', label: 'Playable', items: [] },
                 { key: 'vr-ar', label: 'VR / AR', items: [] },
                 { key: 'game', label: 'Games', items: [] },
                 { key: 'app', label: 'Apps & Tools', items: [] },
@@ -163,11 +167,12 @@
             ];
             filtered.forEach(function (p, idx) {
                 var entry = { p: p, idx: idx };
-                if (matchesFilter(p, 'vr-ar')) groups[0].items.push(entry);
-                else if (p.isOpenSource) groups[3].items.push(entry);
-                else if (p.isApplication) groups[2].items.push(entry);
-                else if (p.isGame) groups[1].items.push(entry);
-                else groups[4].items.push(entry);
+                if (matchesFilter(p, 'playable')) groups[0].items.push(entry);
+                if (matchesFilter(p, 'vr-ar')) groups[1].items.push(entry);
+                else if (p.isOpenSource) groups[4].items.push(entry);
+                else if (p.isApplication) groups[3].items.push(entry);
+                else if (p.isGame) groups[2].items.push(entry);
+                else groups[5].items.push(entry);
             });
 
             tocList.innerHTML = groups.filter(function (g) { return g.items.length > 0; }).map(function (g, gIdx) {
