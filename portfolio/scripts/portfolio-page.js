@@ -5,6 +5,10 @@
     var prevBtn = document.getElementById('prev-page-btn');
     var nextBtn = document.getElementById('next-page-btn');
     var searchInput = document.getElementById('portfolio-search');
+    var tagPillsContainer = document.getElementById('portfolio-tag-pills');
+    var tagFilterWrap = document.getElementById('tag-filter-wrap');
+    var tagFilterToggle = document.getElementById('tag-filter-toggle');
+    var tagFilterLabel = document.getElementById('tag-filter-label');
     var filterButtons = document.querySelectorAll('#portfolio-filters .filter-btn');
 
     function getPageSize() {
@@ -15,9 +19,11 @@
 
     var allProjects = [];
     var activeFilter = 'all';
+    var activeTags = [];
+    var tagMode = 'any';
     var searchQuery = '';
     var currentPage = 1;
-    var selectedIdx = null;
+    var selectedAllIdx = null;
 
     var ICONS = {
         android: '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.523 15.341a.75.75 0 1 1 0-1.5.75.75 0 0 1 0 1.5m-11.046 0a.75.75 0 1 1 0-1.5.75.75 0 0 1 0 1.5m11.405-6.02 1.997-3.46a.416.416 0 0 0-.152-.567.416.416 0 0 0-.568.152l-2.022 3.503C15.59 8.244 13.853 7.85 12 7.85s-3.59.394-5.137 1.099L4.841 5.446a.416.416 0 0 0-.568-.152.416.416 0 0 0-.152.567l1.997 3.46C2.688 11.186.343 14.658 0 18.761h24c-.343-4.103-2.688-7.575-6.118-9.44"/></svg>',
@@ -45,6 +51,11 @@
             .replace(/"/g, '&quot;');
     }
 
+    function isWebProject(project) {
+        var techs = (project.technologies || []).join(' ').toLowerCase();
+        return /\b(php|laravel|moodle|html5|css3|responsive web design|web administration|asp\.net|blazor)\b/.test(techs);
+    }
+
     function matchesFilter(project, filter) {
         if (filter === 'all') return true;
         if (filter === 'playable') {
@@ -52,13 +63,188 @@
         }
         if (filter === 'itch') return Boolean(project.itch);
         if (filter === 'game') return Boolean(project.isGame);
-        if (filter === 'app') return Boolean(project.isApplication);
-        if (filter === 'opensource') return Boolean(project.isOpenSource);
+        if (filter === 'web') return Boolean(!project.isGame && isWebProject(project));
+        if (filter === 'app') return Boolean(!project.isGame && project.isApplication && !isWebProject(project));
+        if (filter === 'tools' || filter === 'opensource') return Boolean(project.isOpenSource);
         if (filter === 'vr-ar') {
             var techs = (project.technologies || []).join(' ').toLowerCase();
             return /\b(vr|ar|vuforia|steamvr|quest)\b/.test(techs);
         }
         return true;
+    }
+
+    var CURATED_TAGS = [
+        { key: 'games', label: 'Games' },
+        { key: 'opensource', label: 'Open Source' },
+        { key: 'playable', label: 'Playable' },
+        { key: 'itch', label: 'itch' },
+        { key: 'vr', label: 'VR' },
+        { key: 'ar', label: 'AR' },
+        { key: 'bot', label: 'Bot' },
+        { key: 'plugin', label: 'Plugin' },
+        { key: 'unity', label: 'Unity' }
+    ];
+
+    function projectText(project) {
+        return [
+            project.title || '',
+            project.description || '',
+            (project.technologies || []).join(' ')
+        ].join(' ').toLowerCase();
+    }
+
+    function matchesTag(project, tag) {
+        if (!tag) return true;
+        if (tag === 'games') return Boolean(project.isGame);
+        if (tag === 'opensource') return Boolean(project.isOpenSource);
+        if (tag === 'playable') return Boolean(project.isGame && project.store && project.store.isAvailable && project.store.link);
+        if (tag === 'itch') return Boolean(project.itch);
+        if (tag === 'vr') return /\b(vr|steamvr|quest|virtual reality)\b/.test(projectText(project));
+        if (tag === 'ar') return /\b(ar|vuforia|augmented reality)\b/.test(projectText(project));
+        if (tag === 'bot') return /\b(bot|telegram)\b/.test(projectText(project));
+        if (tag === 'plugin') return Boolean(project.isOpenSource && !project.isApplication);
+        if (tag === 'unity') return /\b(unity|unity3d)\b/.test((project.technologies || []).join(' ').toLowerCase());
+        return true;
+    }
+
+    function matchesTags(project, tags) {
+        if (!tags || tags.length === 0) return true;
+        if (tagMode === 'all') {
+            return tags.every(function (t) { return matchesTag(project, t); });
+        }
+        return tags.some(function (t) { return matchesTag(project, t); });
+    }
+
+    function syncTagToggle() {
+        if (!tagFilterToggle) return;
+        tagFilterToggle.classList.toggle('has-active', activeTags.length > 0);
+        if (tagFilterLabel) {
+            tagFilterLabel.textContent = activeTags.length > 0 ? 'Filter (' + activeTags.length + ')' : 'Filter';
+        }
+    }
+
+    function renderTagPills(projects) {
+        if (!tagPillsContainer) return;
+        syncTagToggle();
+        var clearHtml = activeTags.length > 0 ? '<button type="button" class="tag-pill-clear">Clear</button>' : '';
+        var pillsHtml = CURATED_TAGS.map(function (t) {
+            var count = projects.filter(function (p) { return matchesTag(p, t.key); }).length;
+            var isActive = activeTags.indexOf(t.key) !== -1;
+            return '<button type="button" class="tag-pill-btn' + (isActive ? ' is-active' : '') + '" data-tag="' + escapeHtml(t.key) + '" aria-pressed="' + (isActive ? 'true' : 'false') + '">' + escapeHtml(t.label) + ' (' + count + ')</button>';
+        }).join('');
+        tagPillsContainer.innerHTML =
+            '<div class="tag-popover-header"><span>Filter by tag</span>' + clearHtml + '</div>' +
+            '<div class="tag-popover-grid">' + pillsHtml + '</div>' +
+            '<div class="tag-popover-footer">' +
+                '<span>Match mode</span>' +
+                '<div class="tag-mode-switch" role="group" aria-label="Tag match mode">' +
+                    '<button type="button" class="tag-mode-btn' + (tagMode === 'any' ? ' is-active' : '') + '" data-mode="any" aria-pressed="' + (tagMode === 'any' ? 'true' : 'false') + '">Any</button>' +
+                    '<button type="button" class="tag-mode-btn' + (tagMode === 'all' ? ' is-active' : '') + '" data-mode="all" aria-pressed="' + (tagMode === 'all' ? 'true' : 'false') + '">All</button>' +
+                '</div>' +
+            '</div>';
+
+        tagPillsContainer.querySelectorAll('.tag-mode-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var nextMode = btn.getAttribute('data-mode') === 'all' ? 'all' : 'any';
+                if (nextMode === tagMode) return;
+                tagMode = nextMode;
+                selectedAllIdx = null;
+                currentPage = 1;
+                updateUrlParams();
+                renderTagPills(allProjects);
+                render();
+            });
+        });
+
+        tagPillsContainer.querySelectorAll('.tag-pill-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var key = btn.getAttribute('data-tag');
+                var idx = activeTags.indexOf(key);
+                if (idx === -1) activeTags.push(key);
+                else activeTags.splice(idx, 1);
+                selectedAllIdx = null;
+                currentPage = 1;
+                updateUrlParams();
+                renderTagPills(allProjects);
+                render();
+            });
+        });
+
+        var clearBtn = tagPillsContainer.querySelector('.tag-pill-clear');
+        if (clearBtn) {
+            clearBtn.addEventListener('click', function () {
+                activeTags = [];
+                selectedAllIdx = null;
+                currentPage = 1;
+                updateUrlParams();
+                renderTagPills(allProjects);
+                render();
+            });
+        }
+    }
+
+    var VALID_CATEGORIES = ['all', 'playable', 'game', 'app', 'web', 'tools', 'vr-ar', 'itch', 'opensource'];
+    var CATEGORY_ALIASES = {
+        'games': 'game',
+        'apps': 'app',
+        'tool': 'tools',
+        'vr': 'vr-ar',
+        'ar': 'vr-ar',
+        'vr/ar': 'vr-ar',
+        'itch.io': 'itch',
+        'open-source': 'opensource'
+    };
+
+    function normalizeCategory(val) {
+        var k = String(val || '').trim().toLowerCase();
+        if (!k) return 'all';
+        if (CATEGORY_ALIASES[k]) return CATEGORY_ALIASES[k];
+        return VALID_CATEGORIES.indexOf(k) !== -1 ? k : 'all';
+    }
+
+    function updateUrlParams() {
+        if (!window.history || !window.history.replaceState) return;
+        var params = new URLSearchParams(window.location.search);
+        if (activeFilter && activeFilter !== 'all') params.set('category', activeFilter);
+        else params.delete('category');
+        if (activeTags.length > 0) params.set('tag', activeTags.join(','));
+        else params.delete('tag');
+        if (activeTags.length > 0 && tagMode === 'all') params.set('mode', 'all');
+        else params.delete('mode');
+        var qs = params.toString();
+        var nextUrl = window.location.pathname + (qs ? '?' + qs : '') + window.location.hash;
+        window.history.replaceState(null, '', nextUrl);
+    }
+
+    function applyInitialUrlParams() {
+        var params = new URLSearchParams(window.location.search);
+        var cat = params.get('category');
+        if (cat) {
+            activeFilter = normalizeCategory(cat);
+            syncFilterButtons();
+        }
+        var tagParam = params.get('tag');
+        if (tagParam) {
+            var validKeys = CURATED_TAGS.map(function (t) { return t.key; });
+            activeTags = tagParam.split(',').map(function (s) {
+                return s.trim().toLowerCase();
+            }).filter(function (s, i, arr) {
+                return validKeys.indexOf(s) !== -1 && arr.indexOf(s) === i;
+            });
+            if (activeTags.length > 0 && tagPillsContainer && tagFilterToggle) {
+                tagPillsContainer.classList.add('is-open');
+                tagFilterToggle.classList.add('is-open');
+                tagFilterToggle.setAttribute('aria-expanded', 'true');
+            }
+        }
+        var modeParam = (params.get('mode') || '').trim().toLowerCase();
+        tagMode = modeParam === 'all' ? 'all' : 'any';
+    }
+
+    function syncFilterButtons() {
+        filterButtons.forEach(function (b) {
+            b.classList.toggle('is-active', (b.getAttribute('data-filter') || 'all') === activeFilter);
+        });
     }
 
     function matchesSearch(project, query) {
@@ -155,14 +341,46 @@
         return badges;
     }
 
-    function render() {
-        var filtered = allProjects.filter(function (p) {
-            return matchesFilter(p, activeFilter) && matchesSearch(p, searchQuery);
+    function renderToc() {
+        if (!tocList) return;
+        var categories = [
+            { key: 'all', label: 'All', count: allProjects.length },
+            { key: 'game', label: 'Games', count: allProjects.filter(function (p) { return matchesFilter(p, 'game'); }).length },
+            { key: 'app', label: 'App', count: allProjects.filter(function (p) { return matchesFilter(p, 'app'); }).length },
+            { key: 'web', label: 'Web', count: allProjects.filter(function (p) { return matchesFilter(p, 'web'); }).length },
+            { key: 'tools', label: 'Tools', count: allProjects.filter(function (p) { return matchesFilter(p, 'tools'); }).length }
+        ];
+
+        tocList.innerHTML = '<ul class="portfolio-toc-list">' + categories.map(function (c) {
+            var isActive = activeFilter === c.key && selectedAllIdx === null;
+            return '<li><button type="button" class="portfolio-toc-btn portfolio-toc-cat-btn' + (isActive ? ' is-active' : '') + '" data-cat="' + c.key + '">' + escapeHtml(c.label + ' (' + c.count + ')') + '</button></li>';
+        }).join('') + '</ul>';
+
+        tocList.querySelectorAll('.portfolio-toc-cat-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var cat = btn.getAttribute('data-cat');
+                activeFilter = cat;
+                selectedAllIdx = null;
+                currentPage = 1;
+                syncFilterButtons();
+                updateUrlParams();
+                render();
+            });
         });
+    }
+
+    function render() {
+        renderToc();
+
+        var isSingleSelected = selectedAllIdx !== null && selectedAllIdx >= 0 && selectedAllIdx < allProjects.length;
+        var filtered = isSingleSelected
+            ? [allProjects[selectedAllIdx]]
+            : allProjects.filter(function (p) {
+                return matchesFilter(p, activeFilter) && matchesTags(p, activeTags) && matchesSearch(p, searchQuery);
+            });
 
         if (filtered.length === 0) {
             grid.innerHTML = '<p class="portfolio-empty">No projects match the current filter.</p>';
-            if (tocList) tocList.innerHTML = '';
             if (paginationInfo) paginationInfo.textContent = '0 projects';
             if (prevBtn) prevBtn.disabled = true;
             if (nextBtn) nextBtn.disabled = true;
@@ -175,49 +393,7 @@
         if (currentPage < 1) currentPage = 1;
 
         var startIdx = (currentPage - 1) * pageSize;
-        var isSingleSelected = selectedIdx !== null && selectedIdx >= 0 && selectedIdx < filtered.length;
-        var pageItems = isSingleSelected ? [filtered[selectedIdx]] : filtered.slice(startIdx, startIdx + pageSize);
-
-        if (tocList) {
-            var groups = [
-                { key: 'playable', label: 'Playable', items: [] },
-                { key: 'itch', label: 'itch.io', items: [] },
-                { key: 'vr-ar', label: 'VR / AR', items: [] },
-                { key: 'game', label: 'Games', items: [] },
-                { key: 'app', label: 'Apps & Tools', items: [] },
-                { key: 'opensource', label: 'Open Source', items: [] },
-                { key: 'other', label: 'Other', items: [] }
-            ];
-            filtered.forEach(function (p, idx) {
-                var entry = { p: p, idx: idx };
-                if (matchesFilter(p, 'playable')) groups[0].items.push(entry);
-                if (matchesFilter(p, 'itch')) groups[1].items.push(entry);
-                if (matchesFilter(p, 'vr-ar')) groups[2].items.push(entry);
-                else if (p.isOpenSource) groups[5].items.push(entry);
-                else if (p.isApplication) groups[4].items.push(entry);
-                else if (p.isGame) groups[3].items.push(entry);
-                else groups[6].items.push(entry);
-            });
-
-            tocList.innerHTML = groups.filter(function (g) { return g.items.length > 0; }).map(function (g, gIdx) {
-                var lis = g.items.map(function (entry) {
-                    var isSelected = entry.idx === selectedIdx;
-                    return '<li><button type="button" class="portfolio-toc-btn' + (isSelected ? ' is-current' : '') + '" data-idx="' + entry.idx + '">' + escapeHtml(entry.p.title) + '</button></li>';
-                }).join('');
-                return '<details class="portfolio-toc-group"' + (gIdx === 0 ? ' open' : '') + '><summary>' + escapeHtml(g.label + ' (' + g.items.length + ')') + '</summary><ul class="portfolio-toc-list">' + lis + '</ul></details>';
-            }).join('');
-
-            tocList.querySelectorAll('.portfolio-toc-btn').forEach(function (btn) {
-                btn.addEventListener('click', function () {
-                    var idx = parseInt(btn.getAttribute('data-idx'), 10);
-                    selectedIdx = selectedIdx === idx ? null : idx;
-                    if (selectedIdx === null) {
-                        currentPage = Math.floor(idx / pageSize) + 1;
-                    }
-                    render();
-                });
-            });
-        }
+        var pageItems = isSingleSelected ? filtered : filtered.slice(startIdx, startIdx + pageSize);
 
         if (paginationInfo) {
             paginationInfo.textContent = isSingleSelected
@@ -273,11 +449,36 @@
             filterButtons.forEach(function (b) { b.classList.remove('is-active'); });
             btn.classList.add('is-active');
             activeFilter = btn.getAttribute('data-filter') || 'all';
-            selectedIdx = null;
+            selectedAllIdx = null;
             currentPage = 1;
+            updateUrlParams();
             render();
         });
     });
+
+    function closeTagPopover() {
+        if (!tagPillsContainer || !tagFilterToggle) return;
+        tagPillsContainer.classList.remove('is-open');
+        tagFilterToggle.classList.remove('is-open');
+        tagFilterToggle.setAttribute('aria-expanded', 'false');
+    }
+
+    if (tagFilterToggle && tagPillsContainer) {
+        tagFilterToggle.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var isOpen = tagPillsContainer.classList.toggle('is-open');
+            tagFilterToggle.classList.toggle('is-open', isOpen);
+            tagFilterToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+        tagPillsContainer.addEventListener('click', function (e) {
+            e.stopPropagation();
+        });
+        document.addEventListener('click', function (e) {
+            if (tagFilterWrap && !tagFilterWrap.contains(e.target)) {
+                closeTagPopover();
+            }
+        });
+    }
 
     if (searchInput) {
         var searchTimer;
@@ -287,7 +488,7 @@
             searchTimer = setTimeout(function () {
                 if (val === searchQuery) return;
                 searchQuery = val;
-                selectedIdx = null;
+                selectedAllIdx = null;
                 currentPage = 1;
                 render();
             }, 150);
@@ -503,6 +704,8 @@
                 closeLightbox();
             } else if (modal && modal.classList.contains('is-open')) {
                 closeProjectModal();
+            } else if (tagPillsContainer && tagPillsContainer.classList.contains('is-open')) {
+                closeTagPopover();
             }
         }
     });
@@ -524,6 +727,8 @@
         .then(function (res) { return res.json(); })
         .then(function (data) {
             allProjects = Array.isArray(data) ? data : [];
+            applyInitialUrlParams();
+            renderTagPills(allProjects);
             render();
         })
         .catch(function () {

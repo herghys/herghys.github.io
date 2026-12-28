@@ -1,5 +1,54 @@
 [
     {
+        "title": "DapoerUmi",
+        "icon": "",
+        "description": "Full-stack culinary storefront catalog and order management web application built with ASP.NET Core Web API (.NET 10), Blazor WebAssembly PWA, and PostgreSQL. Features product catalogs, categories, announcements, media uploads, order tracking, and a JWT-protected admin dashboard.",
+        "projectTime": {
+            "startDate": "December 2026",
+            "endDate": "December 2026",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Architected a full-stack .NET 10 solution with ASP.NET Core Web API, Blazor WebAssembly PWA frontend, and shared class library",
+            "Designed RESTful APIs for storefront catalogs, categories, products, orders, announcements, and file uploads backed by PostgreSQL & Entity Framework Core",
+            "Implemented JWT Bearer authentication with BCrypt password hashing for the admin management dashboard",
+            "Deployed the Blazor WebAssembly PWA storefront to Vercel with responsive cross-device UI"
+        ],
+        "technologies": [
+            "ASP.NET Core",
+            "Blazor WebAssembly",
+            "C#",
+            ".NET 10",
+            "PostgreSQL",
+            "Entity Framework Core",
+            "JWT",
+            "PWA",
+            "Vercel",
+            "Git"
+        ],
+        "repo": {
+            "link": "",
+            "isPrivate": true
+        },
+        "store": {
+            "link": "https://dapoerumi-herghys.vercel.app/",
+            "isAvailable": true,
+            "buttonText": "Visit Website"
+        },
+        "screenshot": {
+            "orientation": "landscape",
+            "path": "",
+            "images": []
+        },
+        "isGame": false,
+        "isApplication": true,
+        "isPersonalProject": false,
+        "isWorkProject": false,
+        "isClientProject": true,
+        "isFreelanceProject": false,
+        "isOpenSource": false
+    },
+    {
         "title": "Make24 Multiplayer",
         "icon": "",
         "description": "Unity WebGL real-time multiplayer math puzzle game based on the classic Make 24 card game, powered by a custom WebSocket (WSS) server where players race to combine four numbers using arithmetic operations to reach 24.",
@@ -1723,5 +1772,165 @@
         "isClientProject": false,
         "isFreelanceProject": true,
         "isOpenSource": false
+    },
+    {
+        "title": "Unity GameObject Script Assigner",
+        "icon": "",
+        "description": "Open-source Unity Editor tool to batch-assign multiple scripts to selected GameObjects, streamlining scene setup and repetitive inspector workflows.",
+        "projectTime": {
+            "startDate": "",
+            "endDate": "",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Built a Unity Editor utility for assigning multiple scripts to GameObjects in bulk",
+            "Reduced repetitive manual inspector work during scene assembly"
+        ],
+        "technologies": [
+            "Unity3D",
+            "C#",
+            "Unity Editor",
+            "Git"
+        ],
+        "repo": {
+            "link": "https://github.com/herghys/Unity-GameObject-Script-Assigner",
+            "isPrivate": false
+        },
+        "store": {
+            "link": "",
+            "isAvailable": false
+        },
+        "screenshot": {
+            "orientation": "landscape",
+            "path": "",
+            "images": []
+        },
+        "isGame": false,
+        "isApplication": false,
+        "isPersonalProject": true,
+        "isWorkProject": false,
+        "isClientProject": false,
+        "isFreelanceProject": false,
+        "isOpenSource": true
+    },
+    {
+        "title": "Animation Batch Settings",
+        "icon": "",
+        "description": "Open-source Unity Editor utility to modify and apply import/animation settings across multiple animation clips in bulk.",
+        "projectTime": {
+            "startDate": "",
+            "endDate": "",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Developed a Unity Editor tool for batch-configuring animation clip settings",
+            "Streamlined asset pipeline consistency across large animation libraries"
+        ],
+        "technologies": [
+            "Unity3D",
+            "C#",
+            "Unity Editor",
+            "Git"
+        ],
+        "repo": {
+            "link": "https://github.com/herghys/Animation-Batch-Settings",
+            "isPrivate": false
+        },
+        "store": {
+            "link": "",
+            "isAvailable": false
+        },
+        "screenshot": {
+            "orientation": "landscape",
+            "path": "",
+            "images": []
+        },
+        "isGame": false,
+        "isApplication": false,
+        "isPersonalProject": true,
+        "isWorkProject": false,
+        "isClientProject": false,
+        "isFreelanceProject": false,
+        "isOpenSource": true
+    },
+    {
+        "title": "Multiple Ads Manager",
+        "icon": "",
+        "description": "Open-source Unity plugin for managing multiple advertising networks and ad placements through a unified, modular C# interface.",
+        "projectTime": {
+            "startDate": "",
+            "endDate": "",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Designed a unified ad management wrapper for handling multiple ad providers in Unity",
+            "Simplified ad integration and placement switching across mobile game projects"
+        ],
+        "technologies": [
+            "Unity3D",
+            "C#",
+            "Mobile Ads",
+            "Git"
+        ],
+        "repo": {
+            "link": "https://github.com/herghys/MultipleAdsManager",
+            "isPrivate": false
+        },
+        "store": {
+            "link": "",
+            "isAvailable": false
+        },
+        "screenshot": {
+            "orientation": "landscape",
+            "path": "",
+            "images": []
+        },
+        "isGame": false,
+        "isApplication": false,
+        "isPersonalProject": true,
+        "isWorkProject": false,
+        "isClientProject": false,
+        "isFreelanceProject": false,
+        "isOpenSource": true
+    },
+    {
+        "title": "Unity Custom Dropdown",
+        "icon": "",
+        "description": "Open-source custom dropdown and searchable UI component extension for Unity (uGUI / TextMeshPro) with built-in filtering.",
+        "projectTime": {
+            "startDate": "",
+            "endDate": "",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Built a reusable custom search bar and dropdown UI component for Unity",
+            "Packaged as a modular, drop-in extension for Unity projects"
+        ],
+        "technologies": [
+            "Unity3D",
+            "C#",
+            "Unity UI (uGUI)",
+            "Git"
+        ],
+        "repo": {
+            "link": "https://github.com/herghys/Unity-Custom-Dropdown",
+            "isPrivate": false
+        },
+        "store": {
+            "link": "",
+            "isAvailable": false
+        },
+        "screenshot": {
+            "orientation": "landscape",
+            "path": "",
+            "images": []
+        },
+        "isGame": false,
+        "isApplication": false,
+        "isPersonalProject": true,
+        "isWorkProject": false,
+        "isClientProject": false,
+        "isFreelanceProject": false,
+        "isOpenSource": true
     }
 ]
