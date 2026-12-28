@@ -37,8 +37,12 @@
         },
         "screenshot": {
             "orientation": "landscape",
-            "path": "",
-            "images": []
+            "path": "dapoerumi",
+            "images": [
+                "1.webp",
+                "2.webp",
+                "3.webp"
+            ]
         },
         "isGame": false,
         "isApplication": true,
@@ -281,8 +285,12 @@
         },
         "screenshot": {
             "orientation": "landscape",
-            "path": "",
-            "images": []
+            "path": "linjunnailart",
+            "images": [
+                "1.webp",
+                "2.webp",
+                "3.webp"
+            ]
         },
         "isGame": false,
         "isApplication": true,
@@ -323,9 +331,14 @@
             "isAvailable": true
         },
         "screenshot": {
-            "orientation": "portrait",
-            "path": "",
-            "images": []
+            "orientation": "landscape",
+            "path": "pongevolved",
+            "images": [
+                "1.webp",
+                "2.webp",
+                "3.webp",
+                "4.webp"
+            ]
         },
         "isGame": true,
         "isMultiplayerGame": false,
@@ -370,8 +383,13 @@
         },
         "screenshot": {
             "orientation": "portrait",
-            "path": "",
-            "images": []
+            "path": "tap",
+            "images": [
+                "1.webp",
+                "2.webp",
+                "3.webp",
+                "4.webp"
+            ]
         },
         "isGame": true,
         "isMultiplayerGame": false,
@@ -412,8 +430,114 @@
         },
         "screenshot": {
             "orientation": "portrait",
-            "path": "",
-            "images": []
+            "path": "tapcolored",
+            "images": [
+                "1.webp",
+                "2.webp",
+                "3.webp",
+                "4.webp",
+                "5.webp"
+            ]
+        },
+        "isGame": true,
+        "isMultiplayerGame": false,
+        "isApplication": false,
+        "isPersonalProject": true,
+        "isWorkProject": false,
+        "isClientProject": false,
+        "isFreelanceProject": false,
+        "isOpenSource": false
+    },
+    {
+        "title": "Tap Shapez",
+        "icon": "",
+        "description": "Casual quick-session mobile arcade game developed by Herghys Studio for Google Play, focused on fast shape-recognition and reflex tapping mechanics.",
+        "projectTime": {
+            "startDate": "December 2026",
+            "endDate": "December 2026",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Designed and programmed fast-paced shape-tapping reflex mechanics and progressive scoring",
+            "Built responsive portrait UI and touch feedback for Android devices",
+            "Integrated Google AdMob and Google Play Services under Herghys Studio"
+        ],
+        "technologies": [
+            "Unity3D",
+            "C#",
+            "Android",
+            "Google AdMob SDK",
+            "Google Play Services",
+            "Git"
+        ],
+        "repo": {
+            "link": "",
+            "isPrivate": true
+        },
+        "store": {
+            "link": "https://play.google.com/store/apps/details?id=com.HerghysStudio.TapShapez",
+            "isAvailable": true
+        },
+        "screenshot": {
+            "orientation": "portrait",
+            "path": "tapshapez",
+            "images": [
+                "1.webp",
+                "2.webp",
+                "3.webp",
+                "4.webp",
+                "5.webp"
+            ]
+        },
+        "isGame": true,
+        "isMultiplayerGame": false,
+        "isApplication": false,
+        "isPersonalProject": true,
+        "isWorkProject": false,
+        "isClientProject": false,
+        "isFreelanceProject": false,
+        "isOpenSource": false
+    },
+    {
+        "title": "Tap Math",
+        "icon": "",
+        "description": "Fast-paced mental math and brain-training mobile arcade game developed by Herghys Studio for Google Play, challenging players to tap the correct arithmetic answer before descending blocks reach the bottom.",
+        "projectTime": {
+            "startDate": "December 2026",
+            "endDate": "December 2026",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Built arcade arithmetic gameplay (addition, subtraction, multiplication) with falling blocks and instant-loss reflex pacing",
+            "Implemented retro-styled responsive portrait UI and offline play support",
+            "Integrated Google Play Services and Google AdMob under Herghys Studio"
+        ],
+        "technologies": [
+            "Unity3D",
+            "C#",
+            "Android",
+            "Google AdMob SDK",
+            "Google Play Services",
+            "Git"
+        ],
+        "repo": {
+            "link": "",
+            "isPrivate": true
+        },
+        "store": {
+            "link": "https://play.google.com/store/apps/details?id=com.HerghysStudio.TapMath",
+            "isAvailable": true
+        },
+        "screenshot": {
+            "orientation": "portrait",
+            "path": "tapmath",
+            "images": [
+                "1.webp",
+                "2.webp",
+                "3.webp",
+                "4.webp",
+                "5.webp"
+            ]
         },
         "isGame": true,
         "isMultiplayerGame": false,
