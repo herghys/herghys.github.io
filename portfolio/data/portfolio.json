@@ -31,6 +31,7 @@
             "isAvailable": true,
             "buttonText": "Play Live"
         },
+        "itch": "https://herghys.itch.io/make-24",
         "screenshot": {
             "orientation": "landscape",
             "path": "make24",
@@ -83,6 +84,7 @@
             "isAvailable": true,
             "buttonText": "Play Web App"
         },
+        "itch": "https://herghys.itch.io/zoolo",
         "screenshot": {
             "orientation": "landscape",
             "path": "zoolo",
@@ -133,6 +135,7 @@
             "isAvailable": true,
             "buttonText": "Live Web App"
         },
+        "itch": "https://herghys.itch.io/atomic",
         "screenshot": {
             "orientation": "landscape",
             "path": "periodictable",
