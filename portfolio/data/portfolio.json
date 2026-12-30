@@ -1,5 +1,56 @@
 [
     {
+        "title": "Bloodline",
+        "icon": "",
+        "description": "Zero-database, browser-only Family Tree Builder built with C# and Blazor WebAssembly (.NET 11). Supports adding/editing people, linking spouses and parents, automatic generation layout with SVG connectors, pan & zoom canvas, compressed .ftree save/load files, EN/ID localization, and Royal/Modern themes.",
+        "projectTime": {
+            "startDate": "December 2026",
+            "endDate": "December 2026",
+            "currentlyWorking": false
+        },
+        "tasks": [
+            "Built a zero-database Family Tree Builder in C# and Blazor WebAssembly (.NET 11) with automatic generation layout and SVG connector lines",
+            "Implemented interactive pan/zoom canvas, quick-add relationship buttons (+ Child, + Spouse, + Parent), and Royal/Modern theme switching",
+            "Added compressed .ftree (and legacy .json) file import/export including portraits, flags, and multiple partners",
+            "Configured instant EN/ID localization with .resx resources and automated GitHub Pages deployment via GitHub Actions"
+        ],
+        "technologies": [
+            "C#",
+            "Blazor WebAssembly",
+            ".NET 11",
+            "SVG",
+            "HTML5",
+            "CSS3",
+            "GitHub Actions",
+            "Git"
+        ],
+        "repo": {
+            "link": "https://github.com/herghys/Bloodline",
+            "isPrivate": false
+        },
+        "store": {
+            "link": "https://herghys.github.io/Bloodline/",
+            "isAvailable": true,
+            "buttonText": "Open Web App"
+        },
+        "screenshot": {
+            "orientation": "landscape",
+            "path": "bloodline",
+            "images": [
+                "1.webp",
+                "2.webp",
+                "3.webp"
+            ]
+        },
+        "isGame": false,
+        "isApplication": true,
+        "isPersonalProject": true,
+        "isWorkProject": false,
+        "isClientProject": false,
+        "isFreelanceProject": false,
+        "isOpenSource": true
+    },
+    {
         "title": "DapoerUmi",
         "icon": "",
         "description": "Full-stack culinary storefront catalog and order management web application built with ASP.NET Core Web API (.NET 10), Blazor WebAssembly PWA, and PostgreSQL. Features product catalogs, categories, announcements, media uploads, order tracking, and a JWT-protected admin dashboard.",
