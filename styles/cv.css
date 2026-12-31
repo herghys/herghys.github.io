@@ -590,12 +590,42 @@ a:hover {
 
 .footer-links {
     display: flex;
+    align-items: center;
     gap: 1.25rem;
     flex-wrap: wrap;
 }
 
 .footer-links a {
     color: var(--text-secondary);
+}
+
+.footer-social {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding-left: 0.9rem;
+    border-left: 1px solid var(--border-strong);
+}
+
+.footer-icon-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    color: var(--text-secondary);
+    transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.footer-icon-link:hover {
+    color: var(--text);
+    transform: translateY(-1px);
+}
+
+.footer-icon-link svg {
+    width: 16px;
+    height: 16px;
+    display: block;
 }
 
 /* Responsive */
