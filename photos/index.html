@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photos — Helmi Arghya Santosa</title>
+    <meta name="description" content="Stock photography and visual assets portfolio by Helmi Arghya Santosa (Herghys), available for commercial licensing on Shutterstock." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles/cv.css" />
+    <script>
+        (function () {
+            var t = localStorage.getItem('herghys_theme') || 'dark';
+            if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+        })();
+    </script>
+    <style>
+        .shutterstock-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.5rem;
+        }
+        .shutterstock-card-info {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            min-width: 240px;
+            flex: 1;
+        }
+        .shutterstock-icon {
+            width: 44px;
+            height: 44px;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            border: 1px solid var(--border-strong);
+            background: var(--bg);
+            color: var(--accent);
+        }
+        .shutterstock-title {
+            margin: 0 0 0.35rem;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--text);
+        }
+        .shutterstock-desc {
+            margin: 0;
+            font-size: 0.9rem;
+            line-height: 1.55;
+            color: var(--text-secondary);
+        }
+        .shutterstock-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 0.6rem 1.1rem;
+            border-radius: 6px;
+            border: 1px solid var(--accent);
+            background: var(--accent);
+            color: #ffffff;
+            font-size: 0.875rem;
+            font-weight: 500;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: opacity 0.15s ease;
+        }
+        .shutterstock-cta:hover {
+            opacity: 0.9;
+        }
+        .photos-grid {
+            margin-top: 1.5rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 1rem;
+        }
+        .photo-card {
+            display: block;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+            text-decoration: none;
+            transition: border-color 0.15s ease, transform 0.15s ease;
+        }
+        .photo-card:hover {
+            border-color: var(--border-strong);
+            transform: translateY(-2px);
+        }
+        .photo-card img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            display: block;
+        }
+        .photo-card-caption {
+            padding: 0.7rem 0.85rem;
+            font-size: 0.8125rem;
+            color: var(--text-secondary);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-nav">
+        <div class="site-nav-inner">
+            <a href="../" class="site-brand">Helmi Arghya Santosa</a>
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+            <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+                <a href="../">Resume / CV</a>
+                <a href="../portfolio/">Portfolio</a>
+                <a href="./" style="color: var(--text); font-weight: 600;">Photos</a>
+                <a href="../PrivacyPolicyCollection/">Privacy Policies</a>
+                <a href="https://github.com/herghys" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/herghys/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <button type="button" class="btn-print" id="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme"></button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="cv-container">
+        <section class="cv-header" aria-label="Photography portfolio introduction">
+            <h1 class="cv-name">Photography &amp; Visual Assets</h1>
+            <p class="cv-role">Stock photography and visual collections published under <strong>Herghys</strong>.</p>
+        </section>
+
+        <section aria-label="Shutterstock Contributor Profile">
+            <div class="shutterstock-card">
+                <div class="shutterstock-card-info">
+                    <span class="shutterstock-icon" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+                    </span>
+                    <div>
+                        <h2 class="shutterstock-title">Herghys on Shutterstock</h2>
+                        <p class="shutterstock-desc">Browse and license original photos and visual assets directly from my Shutterstock contributor portfolio.</p>
+                    </div>
+                </div>
+                <a href="https://www.shutterstock.com/g/Herghys?rid=490813765&amp;utm_medium=nativeapp&amp;utm_source=ctrbreferral-link" target="_blank" rel="noopener noreferrer" class="shutterstock-cta">
+                    View Full Gallery on Shutterstock
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+            </div>
+
+            <!-- Add local preview cards inside .photos-grid using thumbnails in photos/assets/ -->
+            <div class="photos-grid" id="photos-grid"></div>
+        </section>
+
+        <footer class="cv-footer">
+            <span>&copy; 2026 Helmi Arghya Santosa</span>
+            <div class="footer-links">
+                <a href="../">Resume / CV</a>
+                <a href="../portfolio/">Portfolio</a>
+                <a href="../PrivacyPolicyCollection/">Privacy Policies</a>
+                <a href="https://github.com/herghys" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/herghys/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.shutterstock.com/g/Herghys?rid=490813765&amp;utm_medium=nativeapp&amp;utm_source=ctrbreferral-link" target="_blank" rel="noopener noreferrer">Shutterstock</a>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        (function () {
+            var btn = document.getElementById('theme-toggle');
+            if (!btn) return;
+            function sync() {
+                var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+                btn.innerHTML = isLight
+                    ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>'
+                    : '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
+                btn.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
+            }
+            sync();
+            btn.addEventListener('click', function () {
+                var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+                if (isLight) {
+                    document.documentElement.removeAttribute('data-theme');
+                    localStorage.setItem('herghys_theme', 'dark');
+                } else {
+                    document.documentElement.setAttribute('data-theme', 'light');
+                    localStorage.setItem('herghys_theme', 'light');
+                }
+                sync();
+            });
+            var navToggle = document.getElementById('nav-toggle');
+            var navLinks = document.getElementById('nav-links');
+            if (navToggle && navLinks) {
+                navToggle.addEventListener('click', function () {
+                    var open = navLinks.classList.toggle('is-open');
+                    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+                });
+            }
+        })();
+    </script>
+</body>
+</html>

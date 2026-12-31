@@ -1,7 +1,7 @@
 # HELMI ARGHYA SANTOSA
 **Unity Game Developer & Software Engineer**  
 Tangerang 15151, Indonesia | +62 877-7113-9889 | helmi.santosa1@gmail.com  
-[LinkedIn](https://www.linkedin.com/in/herghys/) | [GitHub](https://github.com/herghys) | [Portfolio](https://herghys.github.io/portfolio)
+[LinkedIn](https://www.linkedin.com/in/herghys/) | [GitHub](https://github.com/herghys) | [Portfolio](https://herghys.github.io/portfolio) | [Shutterstock](https://www.shutterstock.com/g/Herghys?rid=490813765&utm_medium=nativeapp&utm_source=ctrbreferral-link)
 
 ---
 
@@ -18,12 +18,13 @@ Experienced in educational games with interactive quizzes, storytelling and lead
 
 ### CORE COMPETENCIES & TECHNICAL SKILLS
 
-- **Languages:** C#, VB.NET, Java, Python, SQL, JavaScript, HTML5/CSS3, Arduino (C++)
-- **Game Engines & Frameworks:** Unity3D (2018 - Unity 6), Unity Localization, SteamVR, Vuforia AR SDK, Ready Player Me SDK, .NET Core, .NET Framework, Windows Forms, WPF
+- **Languages:** C#, VB.NET, Java, Python, PHP, SQL, JavaScript, HTML5/CSS3, Arduino (C++)
+- **Game Engines & Frameworks:** Unity3D (2018 - Unity 6), Unity Localization, Unity UI (uGUI), Unity Editor Tools, SteamVR, Vuforia AR SDK, Ready Player Me SDK, .NET 10, .NET Core, .NET Framework, Windows Forms, WPF
+- **Web, Backend & Databases:** ASP.NET Core, Blazor WebAssembly, Entity Framework Core, Laravel, PostgreSQL, MySQL, JWT Authentication, PWA, Vercel
 - **VR & Hardware Platforms:** HTC Vive Pro 2, Meta Quest (Quest 2 / 3 / Pro), SteamVR SDK
 - **Architecture & Gameplay:** Object-Oriented Design (OOD), State Machines, Object Pooling, Event-Driven Architecture, C# Multithreading, Shader Graph, Cinemachine, URP, Vehicle Physics, Flight Kinematics
 - **Networking & Backend APIs:** WebSocket (WSS), RESTful APIs, UnityWebRequest, JSON Serialization, Mirror Networking, Netcode for GameObjects, Telegram API
-- **SDKs & Third-Party Services:** Firebase SDK (Authentication, Analytics, Cloud Messaging), Google Sign-In, Apple Sign-In, Facebook SDK, Google AdMob, Unity IAP, Google In-App Update
+- **SDKs & Third-Party Services:** Firebase SDK (Authentication, Analytics, Cloud Messaging), Google Sign-In, Apple Sign-In, Facebook SDK, Google AdMob, Google AdSense H5 Games Ads, Unity IAP, Google In-App Update
 - **Development Tools & Platforms:** Git, GitHub, Visual Studio, VS Code, Postman, Android Studio, Unity Profiler, Figma
 - **EdTech & LMS:** Moodle LMS integration, educational games, quizzes and gamification
 

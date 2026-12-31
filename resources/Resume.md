@@ -1,7 +1,7 @@
 # HELMI ARGHYA SANTOSA
 **Unity Game Developer & Software Engineer**  
 Tangerang 15151, Indonesia | +62 877-7113-9889 | helmi.santosa1@gmail.com  
-[LinkedIn](https://www.linkedin.com/in/herghys/) | [GitHub](https://github.com/herghys) | [Portfolio](https://herghys.github.io/portfolio)
+[LinkedIn](https://www.linkedin.com/in/herghys/) | [GitHub](https://github.com/herghys) | [Portfolio](https://herghys.github.io/portfolio) | [Shutterstock](https://www.shutterstock.com/g/Herghys?rid=490813765&utm_medium=nativeapp&utm_source=ctrbreferral-link)
 
 ---
 

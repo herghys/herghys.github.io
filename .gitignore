@@ -24,3 +24,6 @@ desktop.ini
 
 # Log Files
 *.log
+
+# Backups
+.backup
