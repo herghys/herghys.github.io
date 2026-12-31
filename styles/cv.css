@@ -601,6 +601,8 @@ a:hover {
 
 .footer-social {
     display: inline-flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
     align-items: center;
     gap: 0.75rem;
     padding-left: 0.9rem;
